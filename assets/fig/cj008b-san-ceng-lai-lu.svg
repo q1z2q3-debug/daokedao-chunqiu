@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三层来路：姓 · 氏 · 族</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="116" font-size="14" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子</text>
+<rect x="150" y="96" width="400" height="46" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="170" y="126" font-size="12" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">因生以赐姓　　胙之土而命之氏</text>
+<text x="60" y="158" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">姓与氏，皆非自取，是授</text>
+<text x="60" y="196" font-size="14" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯</text>
+<rect x="150" y="176" width="400" height="46" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="170" y="206" font-size="12" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以字为谥，因以为族</text>
+<text x="60" y="238" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">族从字出，字从行出</text>
+<text x="60" y="276" font-size="14" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">卿大夫</text>
+<rect x="150" y="256" width="400" height="46" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="170" y="286" font-size="12" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">官有世功，则有官族　　邑亦如之</text>
+<text x="60" y="318" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">唯一自致之门：功与邑</text>
+<line x1="350" y1="142" x2="350" y2="176" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="350" y1="222" x2="350" y2="256" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="150" y="342" width="400" height="46" fill="#FBF3EC" stroke="#994433" stroke-width="1.0"/>
+<text x="350" y="371" font-size="15" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公命以字为展氏</text>
+<text x="60" y="371" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">落地</text>
+<line x1="350" y1="306" x2="350" y2="340" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">名字不是标签，是来路：每一环都有出处，每一环都可核</text>
+</svg>
