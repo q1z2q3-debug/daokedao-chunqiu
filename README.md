@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：**v0.1.1**，已成 2/255 篇（CJ001 隐公元年、CJ002 隐公二年）
+- 当前：**v0.1.2**，已成 3/255 篇（CJ001 隐公元年、CJ002 隐公二年、CJ003 隐公三年）
 
 ## 一、体例
 
@@ -38,7 +38,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 
 ## 四、引用
 
-润泽. 润泽说 道可道之春秋：v0.1.1. 2026. https://q1z2q3-debug.github.io/daokedao-chunqiu/
+润泽. 润泽说 道可道之春秋：v0.1.2. 2026. https://q1z2q3-debug.github.io/daokedao-chunqiu/
 
 ## 五、许可
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **2/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **3/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |

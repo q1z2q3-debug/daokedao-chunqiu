@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">信押体外，便不在体内</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="100" width="196" height="88" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="154" y="134" font-size="20" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">周</text>
+<text x="154" y="162" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">王子狐　质于郑</text>
+<rect x="508" y="100" width="196" height="88" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="606" y="134" font-size="20" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">郑</text>
+<text x="606" y="162" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公子忽　质于周</text>
+<line x1="262" y1="132" x2="496" y2="132" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="496" y1="158" x2="262" y2="158" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="126" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">交质</text>
+<text x="380" y="208" font-size="10.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">两名人质，四字交恶</text>
+<text x="380" y="274" font-size="40" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">信</text>
+<text x="380" y="302" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不由中</text>
+<line x1="56" y1="330" x2="704" y2="330" stroke="#DCD5C8" stroke-width="0.7"/>
+<text x="56" y="366" font-size="14" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">质</text>
+<text x="56" y="390" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">押在体外的凭据</text>
+<text x="276" y="366" font-size="14" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">礼</text>
+<text x="276" y="390" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">走在路上的分寸</text>
+<text x="496" y="366" font-size="14" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">中</text>
+<text x="496" y="390" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从心里出来的那一点</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">信不由中，质无益也</text>
+</svg>
