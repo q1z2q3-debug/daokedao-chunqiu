@@ -60,7 +60,7 @@ def story_inline(key, caption):
     if not os.path.exists(path):
         return '<p class="todo">（缺图：%s）</p>' % key
     return ('<figure class="fig story"><iframe src="../fig/%s.html" title="%s" loading="lazy" '
-            'style="width:100%%;border:1px solid #DCD5C8;background:#F7F4EE;min-height:1240px"></iframe>'
+            'style="width:100%%;border:1px solid #DCD5C8;background:#F7F4EE;min-height:1560px"></iframe>'
             '<figcaption>%s　<a href="../fig/%s.html" target="_blank" rel="noopener">单独打开 ↗</a></figcaption></figure>'
             % (key, caption, caption, key))
 
