@@ -1,0 +1,12 @@
+# 润泽说 道可道之春秋
+
+> 《春秋》经传通释读本。一年一篇，二百五十五篇；每篇十三节。图一故事图为单文件 HTML，图二义理图为手写 SVG。
+
+- 站：https://q1z2q3-debug.github.io/daokedao-chunqiu/
+- 卷首：https://q1z2q3-debug.github.io/daokedao-chunqiu/book.html
+- 首篇 CJ001 隐公元年：https://q1z2q3-debug.github.io/daokedao-chunqiu/ch/cj001.html
+- 故事图（HTML）：https://q1z2q3-debug.github.io/daokedao-chunqiu/fig/cj001a.html
+- 义理图（SVG）：https://q1z2q3-debug.github.io/daokedao-chunqiu/assets/fig/cj001b-yi-zi-de-shen-pan.svg
+- 体例：一年一篇；经依《十三经注疏》本，传用《左传》；异说入「存疑」
+- 版本：v0.1.0（2026-11-28）
+- 许可：正文 CC BY-NC-SA 4.0；经文公有领域

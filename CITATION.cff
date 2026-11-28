@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "润泽说 道可道之春秋"
+abstract: "《春秋》经传通释读本：一年一篇，经与传并列，图一故事图（HTML）与图二义理图（SVG）双版。"
+authors:
+  - family-names: "润泽"
+    name: "润泽"
+version: "0.1.0"
+date-released: 2026-11-28
+url: "https://q1z2q3-debug.github.io/daokedao-chunqiu/"
+repository-code: "https://github.com/q1z2q3-debug/daokedao-chunqiu"
+keywords:
+  - 春秋
+  - 左传
+  - 经学
+  - 通释
+license: CC-BY-NC-SA-4.0
