@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">横陈而北：三逐无功</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="96" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　邓：三次尝试，一个方向</text>
+<text x="400" y="96" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　楚：一次变阵，一个位置</text>
+<rect x="60" y="108" width="300" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="132" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一逐　冲其正面</text>
+<text x="76" y="154" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二逐　仍冲其正面</text>
+<text x="76" y="176" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三逐　仍不克</text>
+<rect x="400" y="108" width="300" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="416" y="132" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　楚师横插巴师之中</text>
+<text x="416" y="154" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　一交即退，让出空位</text>
+<text x="416" y="176" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三　邓人追过，背朝巴师</text>
+<text x="60" y="224" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三　这一退，把「背」交了出去</text>
+<rect x="60" y="236" width="180" height="58" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="260" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">追击者</text>
+<text x="150" y="281" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">邓师三逐不克，见楚退</text>
+<line x1="242" y1="265" x2="286" y2="265" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="290" y="236" width="180" height="58" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="260" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">追过楚阵</text>
+<text x="380" y="281" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阵已横列，一穿即过</text>
+<line x1="472" y1="265" x2="516" y2="265" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="520" y="236" width="180" height="58" fill="#FBF3EC" stroke="#994433" stroke-width="1.0"/>
+<text x="610" y="260" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">背朝巴师</text>
+<text x="610" y="281" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">楚巴夹攻，邓师败绩</text>
+<text x="340" y="320" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">斗廉不增一卒，只把「背」预先摆好</text>
+<text x="60" y="352" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秋：虢仲、芮伯、梁伯、荀侯、贾伯伐曲沃——五国之力，无王命</text>
+<text x="60" y="376" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">冬：曹大子来朝，初献乐奏而叹——施父曰「非叹所也」</text>
+<text x="60" y="404" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三逐者力也，衡陈者位也，五国伐曲沃者势也</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三逐不移其向，一北已造其背</text>
+</svg>
