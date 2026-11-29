@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">阙与书：一支笔的两把刀</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="96" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　两篇相接，一副对子</text>
+<rect x="60" y="108" width="300" height="96" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="136" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">元年：阙</text>
+<text x="76" y="162" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不称即位　·　不称姜氏</text>
+<text x="76" y="186" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以「不写」存礼</text>
+<rect x="400" y="108" width="300" height="96" fill="#FBF3EC" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="416" y="136" font-size="9.5" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二年：书</text>
+<text x="416" y="162" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夫人姜氏会齐侯于禚</text>
+<text x="416" y="186" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以「写」定罪：书，奸也</text>
+<text x="60" y="232" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　四字的三个成分</text>
+<rect x="60" y="244" width="196" height="74" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="158" y="272" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">书</text>
+<text x="158" y="300" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">动作：我特意写这一条</text>
+<rect x="272" y="244" width="196" height="74" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="370" y="272" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">奸</text>
+<text x="370" y="300" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">判词：非礼之交的正式罪名</text>
+<rect x="484" y="244" width="196" height="74" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="582" y="272" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">也</text>
+<text x="582" y="300" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">定案：不留余地</text>
+<text x="60" y="344" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三　同年的两条参照：书与不书，皆有其故</text>
+<rect x="60" y="354" width="640" height="34" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="376" font-size="8.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「曷为不系乎邾娄？国之也」　／　「外夫人不卒，此何以卒？录焉尔，我主之也」</text>
+<text x="60" y="412" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去姓断亲，复姓定罪——笔随事转，不随人转</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">阙者存礼，书者定罪</text>
+</svg>
