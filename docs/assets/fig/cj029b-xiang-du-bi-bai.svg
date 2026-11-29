@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">六禁一旨：不许有两个中心</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="96" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　申繻：无相渎（说于夫妇之间）</text>
+<rect x="60" y="108" width="164" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="142" y="136" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">女有家</text>
+<text x="142" y="160" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">女以夫为家</text>
+<rect x="236" y="108" width="164" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="318" y="136" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">男有室</text>
+<text x="318" y="160" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">男以妇为室</text>
+<text x="430" y="136" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">→　无相渎，谓之有礼</text>
+<text x="430" y="160" font-size="9.5" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">→　易此，必败</text>
+<text x="60" y="200" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　辛伯：四乱本（说于王室之内）</text>
+<rect x="60" y="212" width="148" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="238" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">并后</text>
+<text x="134" y="260" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妾与后并</text>
+<rect x="222" y="212" width="148" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="296" y="238" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">匹嫡</text>
+<text x="296" y="260" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">庶与嫡并</text>
+<rect x="384" y="212" width="148" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458" y="238" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">两政</text>
+<text x="458" y="260" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">政出二门</text>
+<rect x="546" y="212" width="148" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="620" y="238" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">耦国</text>
+<text x="620" y="260" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">城与国并</text>
+<text x="60" y="310" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三　三处兑现：说过的都对了，听过的都败了</text>
+<rect x="60" y="318" width="640" height="30" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="84" y="338" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鲁</text>
+<text x="140" y="338" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公薨于车（乘公）</text>
+<rect x="60" y="352" width="640" height="30" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="84" y="372" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">郑</text>
+<text x="140" y="372" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">杀子亹、轘高渠弥</text>
+<rect x="60" y="386" width="640" height="30" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="84" y="406" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">周</text>
+<text x="140" y="406" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">杀周公黑肩、克奔燕</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">相渎必败，耦国必乱</text>
+</svg>
