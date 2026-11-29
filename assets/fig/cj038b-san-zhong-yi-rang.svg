@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三忠一让：乾时之后</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="92" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　一败一入：鲁全盘皆后于「先入」二字</text>
+<rect x="60" y="104" width="148" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="128" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">盟于蔇</text>
+<text x="134" y="149" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">齐无君</text>
+<rect x="224" y="104" width="148" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="298" y="128" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纳子纠</text>
+<text x="298" y="149" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以兵送入</text>
+<rect x="388" y="104" width="148" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="462" y="128" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">桓公先入</text>
+<text x="462" y="149" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">小白自莒先至</text>
+<rect x="552" y="104" width="148" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="128" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乾时败绩</text>
+<text x="626" y="149" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">丧戎路，杀子纠</text>
+<text x="60" y="190" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　四种忠，一种让</text>
+<rect x="60" y="200" width="148" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="224" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秦子·梁子</text>
+<text x="134" y="250" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以公旗辟于下道</text>
+<line x1="78" y1="264" x2="190" y2="264" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="True"/>
+<text x="134" y="279" font-size="7.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">形忠：以身为饵</text>
+<rect x="224" y="200" width="148" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="298" y="224" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">召忽</text>
+<text x="298" y="250" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">子纠死，死之</text>
+<line x1="242" y1="264" x2="354" y2="264" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="True"/>
+<text x="298" y="279" font-size="7.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">节忠：以死明分</text>
+<rect x="388" y="200" width="148" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="462" y="224" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">管仲</text>
+<text x="462" y="250" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">请囚，终为相</text>
+<line x1="406" y1="264" x2="518" y2="264" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="True"/>
+<text x="462" y="279" font-size="7.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">用忠：以功报知</text>
+<rect x="552" y="200" width="148" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="224" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鲍叔</text>
+<text x="626" y="250" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">受之、荐之、让相</text>
+<line x1="570" y1="264" x2="682" y2="264" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="True"/>
+<text x="626" y="279" font-size="7.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">让德：以位让能</text>
+<rect x="60" y="302" width="640" height="34" fill="#FBF3EC" stroke="#994433" stroke-width="1.0"/>
+<text x="76" y="324" font-size="8.4" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「子纠，亲也，请君讨之」——杀亲之名推给鲁，报仇之名留齐，用人之实归己</text>
+<rect x="60" y="368" width="640" height="34" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="390" font-size="8.4" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">召忽死，管仲相：忠有两种，一种守节，一种成事——史家并列，不判高下</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">守节者烈，让位者远</text>
+</svg>
