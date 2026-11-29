@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三处错位与两子之死：卫宣公一朝</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="96" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　三处错位：全在父子之名</text>
+<rect x="60" y="108" width="196" height="84" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="158" y="138" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">烝于夷姜</text>
+<text x="158" y="166" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父纳父妾｜生急子</text>
+<rect x="272" y="108" width="196" height="84" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="370" y="138" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公取子妇</text>
+<text x="370" y="166" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父夺子妻｜生寿、朔</text>
+<rect x="484" y="108" width="196" height="84" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="582" y="138" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宣姜构急子</text>
+<text x="582" y="166" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">继母谮前子｜夷姜缢</text>
+<text x="60" y="220" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　两子之死：同一句话的两种承接</text>
+<rect x="60" y="232" width="300" height="100" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="256" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">寿：载其旌以先，盗杀之</text>
+<text x="76" y="280" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「弃父之命，恶用子矣」</text>
+<text x="76" y="304" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以己代兄——让父命有人承接</text>
+<rect x="400" y="232" width="300" height="100" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="416" y="256" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">急：我之求也，请杀我乎</text>
+<text x="416" y="280" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">弟已为我死，我不能走</text>
+<text x="416" y="304" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以己殉之——使父命不落空</text>
+<rect x="60" y="348" width="640" height="40" fill="#FBF3EC" stroke="#994433" stroke-width="1.0"/>
+<text x="76" y="373" font-size="9.5" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二公子故怨惠公 → 立公子黔牟 → 惠公奔齐（国不有其君）</text>
+<text x="60" y="410" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父已不父，子仍守子——制度失灵时，守制度的人先死</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">名先乱者，亲不得全</text>
+</svg>
