@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">礼乐慈爱，战所畜也</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="86" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　界：三种身份，三条线</text>
+<rect x="60" y="98" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="158" y="122" font-size="7.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子：非展义不巡守</text>
+<text x="158" y="146" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">出必有名</text>
+<rect x="272" y="98" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="370" y="122" font-size="7.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯：非民事不举</text>
+<text x="370" y="146" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">动必系民</text>
+<rect x="484" y="98" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="582" y="122" font-size="7.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">卿：非君命不越竟</text>
+<text x="582" y="146" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">行必有命</text>
+<text x="60" y="178" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　私：人情亦须有名</text>
+<rect x="60" y="190" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="158" y="214" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公会杞伯姬于洮</text>
+<text x="158" y="238" font-size="6.9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">非事也</text>
+<rect x="272" y="190" width="196" height="62" fill="#FBF3EC" stroke="#994433" stroke-width="1.0"/>
+<text x="370" y="214" font-size="6.9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公子友如陈葬原仲</text>
+<text x="370" y="238" font-size="6.9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">非礼也</text>
+<rect x="484" y="190" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="582" y="214" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">原仲，季友之旧也</text>
+<text x="582" y="238" font-size="6.9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同情而不宽纵</text>
+<text x="60" y="272" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三　蓄：兵之本在平时</text>
+<rect x="60" y="284" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="158" y="308" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">让事·乐和</text>
+<text x="158" y="332" font-size="6.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">肯让，肯和</text>
+<rect x="272" y="284" width="196" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="370" y="308" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爱亲·哀丧</text>
+<text x="370" y="332" font-size="6.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爱其亲，哀其死</text>
+<rect x="484" y="284" width="196" height="62" fill="#FBF3EC" stroke="#994433" stroke-width="1.0"/>
+<text x="582" y="308" font-size="7.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">虢弗畜，亟战将饥</text>
+<text x="582" y="332" font-size="6.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不蓄则民疲</text>
+<rect x="60" y="362" width="640" height="32" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="383" font-size="7.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同盟于幽，陈郑服：霸以服成，不以战胜；赐齐侯命而请伐卫：王有名，霸有兵，一手交讫</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">礼乐慈爱，战所畜也</text>
+</svg>
