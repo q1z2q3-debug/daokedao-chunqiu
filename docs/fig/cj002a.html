@@ -151,6 +151,12 @@ document.querySelectorAll('.act .head').forEach(function(b){
     b.setAttribute('aria-expanded', open?'true':'false');
   });
 });
+// 回传高度给篇页，供内嵌自适应
+function reportH(){
+  try{ if(window.parent!==window){var el=document.querySelector('.page')||document.body;var r=el.getBoundingClientRect();var h=Math.ceil(r.bottom+window.scrollY+2);window.parent.postMessage({storyHeight:h},'*')}; }catch(e){}
+}
+window.addEventListener('load', reportH);
+document.querySelectorAll('.act .head').forEach(function(b){ b.addEventListener('click', function(){ setTimeout(reportH, 30); }); });
 </script>
 </body>
 </html>

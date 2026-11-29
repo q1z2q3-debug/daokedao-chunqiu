@@ -59,7 +59,7 @@ def story_inline(key, caption):
     path = os.path.join(DOCS, "fig", key + ".html")
     if not os.path.exists(path):
         return '<p class="todo">（缺图：%s）</p>' % key
-    return ('<figure class="fig story"><iframe src="../fig/%s.html" title="%s" loading="lazy" '
+    return ('<figure class="fig story"><iframe src="../fig/%s.html" title="%s" loading="eager" '
             'style="width:100%%;border:1px solid #DCD5C8;background:#F7F4EE;min-height:1560px"></iframe>'
             '<figcaption>%s　<a href="../fig/%s.html" target="_blank" rel="noopener">单独打开 ↗</a></figcaption></figure>'
             % (key, caption, caption, key))
@@ -114,7 +114,11 @@ def main():
                + '<div class="foot"><div>润泽说 道可道之春秋　v%s　（%s）</div>'
                  '<div><a href="../book.html">卷首</a><a href="../index.html">目录</a>'
                  '<a href="https://github.com/q1z2q3-debug/daokedao-chunqiu">GitHub</a></div></div>\n'
-                 '</div>\n</body>\n</html>\n' % (VER, DATE))
+                 '</div>\n<script>window.addEventListener("message",function(e){'
+                 'var d=e.data||{};if(!d.storyHeight)return;'
+                 'document.querySelectorAll("iframe").forEach(function(f){'
+                 'try{if(f.contentWindow===e.source)f.style.minHeight=(d.storyHeight+2)+"px";}catch(x){}});});'
+                 '</script>\n</body>\n</html>\n' % (VER, DATE))
         open(os.path.join(DOCS, page), "w", encoding="utf-8").write(doc)
         ch["page"] = page
         ch["章题"] = title
