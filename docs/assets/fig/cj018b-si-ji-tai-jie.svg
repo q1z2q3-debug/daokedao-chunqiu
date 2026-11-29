@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四级台阶：从焚物到杀人</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="96" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四种不正之取——逐级上升</text>
+<rect x="60" y="280" width="140" height="92" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="130" y="310" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">焚咸丘</text>
+<text x="130" y="338" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">对　物</text>
+<text x="130" y="362" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取尽无遗</text>
+<rect x="212" y="254" width="140" height="118" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="282" y="284" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名，贱之</text>
+<text x="282" y="312" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">对　名</text>
+<text x="282" y="336" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以名行罚</text>
+<rect x="364" y="228" width="140" height="144" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="434" y="258" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">盟向背之</text>
+<text x="434" y="286" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">对　约</text>
+<text x="434" y="310" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">求成复背</text>
+<rect x="516" y="202" width="140" height="170" fill="#FBF3EC" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="586" y="232" font-size="12.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">曲沃诱杀</text>
+<text x="586" y="260" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">对　人</text>
+<text x="586" y="284" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诱而取命</text>
+<line x1="60" y1="372" x2="700" y2="372" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="60" y="396" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">轻　——　——　——　——　重</text>
+<text x="60" y="418" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">火田尽物　　书名示贬　　求成复背　　诈取其国</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">不正面取者，终须正面补</text>
+</svg>
