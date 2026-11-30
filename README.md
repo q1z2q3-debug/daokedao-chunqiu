@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：**v0.8.96**，已成 166/255 篇（CJ001–CJ166）；襄公十六年　歌诗必类：平公新班底、湨梁归田执二君、高厚诗不类而「同讨不庭」、湛阪败楚、孟庄子塞海陉、穆叔引领西望以辞求救
+- 当前：**v0.8.97**，已成 167/255 篇（CJ001–CJ167）；襄公十七年　不如盖之：重丘之詈、臧坚以杙抉伤守士节、向戌盖华臣之罪而过门必骋、子罕抶不勉者止讴「有诅有祝祸之本」、晏婴唯卿为大夫
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **166/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **167/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
