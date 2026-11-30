@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">盗、疾、狱</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="86" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一　赏与盗</text>
+<rect x="60" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以公姑姊妻之</text>
+<text x="131" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">赏一</text>
+<rect x="218" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">子召外盗</text>
+<text x="289" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">问</text>
+<rect x="376" y="98" width="143" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="447" y="122" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">是赏盗也</text>
+<text x="447" y="146" font-size="6.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纲一</text>
+<rect x="534" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上之所为，民之归也</text>
+<text x="605" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纲二</text>
+<text x="60" y="178" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二　疾与验</text>
+<rect x="60" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">多宠王弱，不可为</text>
+<text x="131" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">断</text>
+<rect x="218" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阙地下冰，重茧衣裘</text>
+<text x="289" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">演</text>
+<rect x="376" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">瘠则甚矣</text>
+<text x="447" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验一</text>
+<rect x="534" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">血气未动</text>
+<text x="605" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验二</text>
+<text x="60" y="272" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三　狱与义</text>
+<rect x="60" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="308" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">士多归之，遂逐之</text>
+<text x="131" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祸</text>
+<rect x="218" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="308" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">必祁大夫</text>
+<text x="289" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">智</text>
+<rect x="376" y="284" width="143" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="447" y="308" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">多杀何为</text>
+<text x="447" y="332" font-size="6.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">止</text>
+<rect x="534" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="308" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不见而归，不告免</text>
+<text x="605" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">义</text>
+<rect x="60" y="362" width="640" height="32" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="383" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同年余事：齐庆佐复讨子牙之党；楚以子南为令尹；叔向之母论龙蛇；栾盈过周而王还所掠、送出轘辕；曹武公始朝；齐卫于商任不敬；州绰争勇爵</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">上之所为</text>
+</svg>
