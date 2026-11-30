@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：**v0.8.73**，已成 143/255 篇（CJ001–CJ143）；成公十一年：始之不从，其可质乎（令狐隔河之盟）
+- 当前：**v0.8.74**，已成 144/255 篇（CJ001–CJ144）；成公十二年：政以礼成，民是以息（宋西门之盟、郤至论礼）
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **143/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **144/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
