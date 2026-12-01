@@ -6,6 +6,13 @@
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
 - 当前：全书 255 篇已毕，v0.9.1 全量校对（512 阅读页零越栏、双图 510 张零压字，体例 255/255 归一）。
 
+## 给大模型／脚本读
+
+- 全书合卷（Markdown，255 篇一次读完）：<https://raw.githubusercontent.com/q1z2q3-debug/daokedao-chunqiu/main/book/FULL.md>
+- 结构化索引（JSON）：<https://raw.githubusercontent.com/q1z2q3-debug/daokedao-chunqiu/main/book/index.json>
+- 逐篇源文（ASCII 名，免编码）：`https://raw.githubusercontent.com/q1z2q3-debug/daokedao-chunqiu/main/book/ascii/CJ001.md` … `CJ255.md`
+- 站点 llms.txt：<https://q1z2q3-debug.github.io/daokedao-chunqiu/llms.txt>
+
 ## 一、体例
 
 一年一篇，依十二公年序连排（隐十一、桓十八、庄三十二、闵二、僖三十三、文十八、宣十八、成十八、襄三十一、昭三十二、定十五、哀二十七）。
