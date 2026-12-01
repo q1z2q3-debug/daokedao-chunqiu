@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十一年——齐为鄎故伐我及清，冉求以「子之耻」激季孙而背城一战；郊之战樊迟「不信子也，请三刻而逾之」，左师入齐军而右师奔，汪锜死而孔子许其无殇；艾陵齐人歌虞殡、不闻金，吴获国书革车八百甲首三千；伍子胥谏越「心腹之疾」、赐属镂以死，曰「盈必毁，天之道也」；孔子三不答，私语冉求「度于礼，施取其厚，事举其中，敛从其薄」
+- 当前：哀公十二年——王正月用田赋，孟子卒而不称夫人，孔子与吊而季氏不絻乃放绖而拜；橐皋之会子贡「盟以周信」「若可寻也，亦可寒也」乃不寻盟；吴藩卫侯之舍，子贡说太宰嚭「堕党而崇仇」而释之，卫侯效夷言；十二月螽，孔子「火犹西流，司历过也」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **239/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **240/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
