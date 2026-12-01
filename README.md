@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：昭公二十五年——黄父之会子大叔辨「是仪也，非礼也」，「夫礼，天之经也，地之义也，民之行也」；鲁季郈斗鸡夺宫、三怨并起，昭公伐季氏而平子三请不许，「无季氏，是无叔孙氏也」，遂「公孙于齐，次于阳州」；鸜鹆来巢而童谣「公出辱之」；昭子「子以逐君成名」而祈死
+- 当前：昭公二十六年——「天王入于成周」，尹氏、召伯、毛伯以王子朝奔楚，子朝「奉周之典籍以奔楚」而闵马父断「文辞何为」；楚子西拒立「赂吾以天下，吾滋不从也」，乃立昭王；申丰以两匹锦止齐师，公孙朝诈降围成，「众可惧也，而不可怒也」；晏子论彗星「天之有彗也，以除秽也」，路寝之叹指陈氏厚施，「唯礼可以已之」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **206/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **207/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
