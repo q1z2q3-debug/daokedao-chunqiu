@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">卫、宋、人</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="84" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 卫：公不敢入</text>
+<rect x="60" y="94" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="120.5" y="119" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纳卫侯</text>
+<text x="120.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">伐</text>
+<rect x="189" y="94" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="249.5" y="119" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">懿子少待</text>
+<text x="249.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">待</text>
+<rect x="318" y="94" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="378.5" y="119" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众勿纳勿出</text>
+<text x="378.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众</text>
+<rect x="447" y="94" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="507.5" y="119" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">申开守陴</text>
+<text x="507.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">陴</text>
+<rect x="576" y="94" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636.5" y="119" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公不敢入</text>
+<text x="636.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">拒</text>
+<text x="60" y="172" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 宋：纵之盈罪</text>
+<rect x="60" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="120.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">六卿因大尹</text>
+<text x="120.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">壅</text>
+<rect x="189" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="249.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">称君命以令</text>
+<text x="249.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">矫</text>
+<rect x="318" y="182" width="121" height="56" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="378.5" y="207" font-size="6.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纵之盈其罪</text>
+<text x="378.5" y="227" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纵</text>
+<rect x="447" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="507.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">卒于连中</text>
+<text x="507.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">死</text>
+<rect x="576" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">甲劫六卿盟</text>
+<text x="636.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">劫</text>
+<text x="60" y="260" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 终：无竞惟人</text>
+<rect x="60" y="270" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="120.5" y="295" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">得梦美必立</text>
+<text x="120.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">梦</text>
+<rect x="189" y="270" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="249.5" y="295" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众曰与之</text>
+<text x="249.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">民</text>
+<rect x="318" y="270" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="378.5" y="295" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众曰无别</text>
+<text x="378.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">散</text>
+<rect x="447" y="270" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="507.5" y="295" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大尹奔楚</text>
+<text x="507.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">奔</text>
+<rect x="576" y="270" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636.5" y="295" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无竞惟人</text>
+<text x="636.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">基</text>
+<rect x="60" y="336" width="640" height="36" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="351" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">重，是你能压住多少人；基，是多少人愿意托住你。卫侯位在兵在而人不在，大尹能劫能立而众曰无别。</text>
+<text x="76" y="364" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">六卿先宣罪、次盟誓、后授甲——次序不乱，所以三族共政。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">纵之，使盈其罪</text>
+</svg>
