@@ -102,6 +102,10 @@ INDEX = """<!DOCTYPE html>
 <p>《春秋》经文一万六千余字，记二百四十二年，二百五十五件大事。经文极简，一个字就是一次判决；《左传》极详，一件事的首尾因果、人物的心术、临事的分寸，都在传里。此本一年一篇，经与传并列：先看经如何记事，再看传如何讲因，最后看两者之间那道缝——那才是「义」。</p>
 <p><a href="book.html">▸ 进入卷首（封面 · 扉页 · 前言 · 序 · 体例 · 篇目表）</a></p>
 <p class="t">已成 %d 篇 / 共 %d 篇　·　v%s</p>
+<!-- apk-dl:start -->
+<div class="apk-dl"><p><a class="apk-btn" href="dl/daokedao-chunqiu-v0.9.1.apk">下载安卓安装包（APK）↓　8.2 MB</a></p>
+<p class="note">零权限、断网可读，含 255 篇全文与 510 张图；校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS</a>（SHA-256 8603ac3b…）。</p></div>
+<!-- apk-dl:end -->
 <h2>已成篇目</h2>
 %s
 <div class="foot"><div>润泽说 道可道之春秋　v%s　（%s）</div>

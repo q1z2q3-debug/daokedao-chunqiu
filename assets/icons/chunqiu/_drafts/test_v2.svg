@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" fill="#F7F4EE"/>
+<circle cx="512" cy="512" r="462" fill="none" stroke="#9A4B2A" stroke-width="6" opacity="0.5"/>
+<circle cx="512" cy="512" r="438" fill="none" stroke="#9A4B2A" stroke-width="2" opacity="0.42"/>
+<rect x="286" y="286" width="452" height="452" rx="12" fill="#9A4B2A"/>
+<rect x="303" y="303" width="418" height="418" rx="7" fill="none" stroke="#F7F4EE" stroke-width="4" opacity="0.55"/>
+<text x="512" y="673" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="350" font-weight="700"
+ fill="#F7F4EE" stroke="#F7F4EE" stroke-width="8" paint-order="stroke">春</text></svg>

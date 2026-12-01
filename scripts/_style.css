@@ -141,3 +141,8 @@ figure.fig figcaption span{color:#9C8E7C;}
   .frontis{padding:52px 20px 44px;}
   .frontis .ftitle{font-size:24px;letter-spacing:.18em;}
 }
+.apk-dl{margin:26px 0 8px;padding:18px 20px;border:1px solid #DCD5C8;background:#FFFDF8}
+.apk-dl p{margin:0}
+.apk-btn{display:inline-block;padding:12px 22px;background:#9A4B2A;color:#F7F4EE!important;text-decoration:none;font-size:15px;letter-spacing:.06em;border-radius:2px}
+.apk-btn:hover{background:#83401f}
+.apk-dl .note{margin-top:10px;font-size:12px;color:#7C6D5C;line-height:1.7}
