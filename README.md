@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公十二年——仲由为季氏宰堕三都：叔孙堕郈，季孙堕费而公山不狃叔孙辄帅费人袭鲁，登武子之台，仲尼命申句须、乐颀下伐之，败诸姑蔑；成不堕，公敛处父「无成，是无孟氏也」，公围成弗克
+- 当前：定公十三年——晋以卫贡五百家起乱：赵鞅杀邯郸午，范氏中行氏伐赵宫，赵鞅奔晋阳，五子谋逐三卿，二子伐公而败奔朝歌，赵鞅归于绛盟于公宫；卫公叔文子富而能臣，子戍骄而将乱。董安于曰「与其害于民，宁我独死」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **225/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **226/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
