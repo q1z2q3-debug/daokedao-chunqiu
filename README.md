@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十九年——越人侵楚「以误吴也」，楚公子庆、公孙宽追至冥而不及；沈诸梁伐东夷，三夷男女盟于敖；叔青如京师，敬王崩
+- 当前：哀公二十年——齐征会于廪丘，为郑谋伐晋而郑辞师还；吴公子庆忌骤谏「不改，必亡」，出居艾适楚，归而欲除不忠者，吴人杀之；十一月越围吴，赵孟降于丧食守「好恶同之」之盟，楚隆先造越军请入视之，达于吴王，王拜稽首，与一箪珠，曰「句践将生忧寡人」，问「史黯何以得为君子」，答「进不见恶，退无谤言」，王曰「宜哉」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **247/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **248/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
