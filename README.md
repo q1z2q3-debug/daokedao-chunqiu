@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十三年——郑悬赏「得桓魋者有赏」而取宋师于嵒、以六邑为虚；黄池盟坛吴晋争先，司马寅观「肉食者无墨，今吴王有墨」而吴让晋；同时越人二隧入吴，弥庸见姑蔑之旗「吾父之旗也」不听太子之谏，太子死、都城破，吴王自刭七人于幕下；子服景伯以职贡之数争班位、以祝宗之言自解；太宰嚭「可胜也，而弗能居也」
+- 当前：哀公十四年（《春秋》绝笔）——西狩获麟，众人以为不祥赐虞人，仲尼曰「麟也」然后取之；小邾射欲使子路要之而子路辞「彼不臣而济其言，是义之也」；齐简公不听御鞅「陈阚不可并」而陈成子闭门迁公，需「事之贼也」，子我见杀于郭关，陈恒执公于舒州；甲午陈恒弑其君，孔子三日齐而请伐齐三，退曰「吾以从大夫之后也，故不敢不言」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **241/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **242/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
