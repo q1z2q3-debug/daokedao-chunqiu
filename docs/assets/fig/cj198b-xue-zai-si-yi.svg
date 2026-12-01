@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">官、礼、火</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="86" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 官与学</text>
+<rect x="60" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">黄帝以云纪，少皞以鸟</text>
+<text x="131" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">官一</text>
+<rect x="218" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五鸠，鸠民者也</text>
+<text x="289" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纲一</text>
+<rect x="376" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">九扈，为九农正</text>
+<text x="447" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">官二</text>
+<rect x="534" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="122" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子失官，学在四夷</text>
+<text x="605" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纲二</text>
+<text x="60" y="178" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 礼与君</text>
+<rect x="60" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子不举，伐鼓于社</text>
+<text x="131" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼</text>
+<rect x="218" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">在此月也，是谓孟夏</text>
+<text x="289" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">历</text>
+<rect x="376" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="214" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">平子弗从</text>
+<text x="447" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失</text>
+<rect x="534" y="190" width="143" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="605" y="214" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不君君矣</text>
+<text x="605" y="238" font-size="6.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纲三</text>
+<text x="60" y="272" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 火与禳</text>
+<rect x="60" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="308" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">彗所以除旧布新</text>
+<text x="131" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天</text>
+<rect x="218" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="308" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宋卫陈郑，皆火房也</text>
+<text x="289" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">分</text>
+<rect x="376" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="308" font-size="5.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">若我用瓘斝玉瓒</text>
+<text x="447" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">禳</text>
+<rect x="534" y="284" width="143" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="605" y="308" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">子产弗与</text>
+<text x="605" y="332" font-size="6.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纲四</text>
+<rect x="60" y="362" width="640" height="32" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="383" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同年余事：小邾穆公赋《菁菁者莪》以答《采叔》；昭子叹「不有以国，其能久乎」；苌弘观容知晋伐戎；荀吴灭陆浑而献俘文宫；长岸之战楚获馀皇而吴以三呼夺还</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">学在四夷</text>
+</svg>
