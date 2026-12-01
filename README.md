@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公二年——「雉门及两观灾」而「冬十月，新作雉门及两观」；巩氏群子弟贼简公，应上年「弃其子弟而好用远人」；桐叛楚而吴使舒鸠氏诱之「为我使之无忌」，「见舟于豫章，而潜师于巢」，败楚师而取巢、获公子繁；邾庄公与夷射姑饮酒，阍乞肉而「夺之杖以敲之」
+- 当前：定公三年——邾庄公门台临廷，阍以瓶水沃廷而诬「夷射姑旋焉」，公「自投于床，废于炉炭，烂，遂卒」，「卞急而好洁，故及是」；鲜虞败晋师于平中，获观虎「恃其勇也」；子常索蔡侯之佩裘、唐侯之肃爽马，止二君三年，唐人窃马而「自拘于司败」，蔡侯归「及汉，执玉而沉」，质子于晋而请伐楚
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **215/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **216/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
