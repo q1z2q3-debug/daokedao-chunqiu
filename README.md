@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十二年——王正月用田赋，孟子卒而不称夫人，孔子与吊而季氏不絻乃放绖而拜；橐皋之会子贡「盟以周信」「若可寻也，亦可寒也」乃不寻盟；吴藩卫侯之舍，子贡说太宰嚭「堕党而崇仇」而释之，卫侯效夷言；十二月螽，孔子「火犹西流，司历过也」
+- 当前：哀公十三年——郑悬赏「得桓魋者有赏」而取宋师于嵒、以六邑为虚；黄池盟坛吴晋争先，司马寅观「肉食者无墨，今吴王有墨」而吴让晋；同时越人二隧入吴，弥庸见姑蔑之旗「吾父之旗也」不听太子之谏，太子死、都城破，吴王自刭七人于幕下；子服景伯以职贡之数争班位、以祝宗之言自解；太宰嚭「可胜也，而弗能居也」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **240/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **241/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
