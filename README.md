@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十七年——卫侯虎幄于藉圃，求令名者共食，浑良夫紫衣狐裘、袒裘带剑，太子数三罪而杀之；越子败吴于笠泽，左右句卒夜鼓，三军潜涉当其中军；赵鞅围卫而「未卜与齐战」乃还；楚论「率贱」而后灭陈；庄公翦戎州、使匠久、欲逐石圃，石圃因匠氏攻公，逾墙折股，入于己氏，「杀女，璧其焉往」遂杀之取璧
+- 当前：哀公十八年——宋杀皇瑗而公闻其情，复皇氏之族、使皇缓为右师；巴人围鄾，初卜「如志」，惠王「宁如志，何卜焉」，寝尹工尹勤先君者，败巴师于鄾而封子国于析，君子曰「惠王知志」「圣人不烦卜筮」；卫石圃逐君起，辄自齐复归，逐石圃而复石魋与大叔遗
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **245/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **246/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
