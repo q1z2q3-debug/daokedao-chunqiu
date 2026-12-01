@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：昭公二十七年——鱄设诸「置剑于鱼中以进」弑吴王僚，而「门阶户席，皆王亲也，夹之以铍」；季札归，「复命哭墓，复位而待」，曰「非我生乱，立者从之，先人之道也」；费无极以「五甲五兵」谗郤宛，国人「或取一编菅焉，或取一秉秆焉」而不肯焚其宅；扈之会「取货于季孙」，晋以「难」复；齐侯「使宰献」，子家子乃以君出
+- 当前：昭公二十八年——昭公求晋，「有求于人，而即其安，人孰矜之」，晋责以「不使一个辱在寡人」；祁胜、邬臧「通室」而祁氏、羊舌氏俱灭，家臣「慭使吾君闻胜与臧之死也以为快」；叔向母「夫有尤物，足以移人。苟非德义，则必有祸」，伯石初生而闻「豺狼之声」；魏献子分十县，成鱄「唯善所在，亲疏一也」；梗阳赂以女乐，阎没、女宽「比置三叹」，「属厌而已」而献子辞之
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **208/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **209/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
