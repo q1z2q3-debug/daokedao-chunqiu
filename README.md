@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公元年——魏舒「将建天子，而易位以令」，田于大陆而卒于宁，范献子去其柏椁；薛宰争「各复旧职」而士弥牟判「薛征于人，宋征于鬼」，执仲幾于京师；子家子「易几而哭」「君不命而薨，羁不敢见」「君知其出也，而未知其入也，羁将逃也」；季孙欲沟绝昭公墓域、欲定恶谥，皆因荣驾鹅两言而止，昭公终葬墓道南，孔子为司寇「沟而合诸墓」；女叔宽断「天之所坏，不可支也；众之所为，不可奸也」
+- 当前：定公二年——「雉门及两观灾」而「冬十月，新作雉门及两观」；巩氏群子弟贼简公，应上年「弃其子弟而好用远人」；桐叛楚而吴使舒鸠氏诱之「为我使之无忌」，「见舟于豫章，而潜师于巢」，败楚师而取巢、获公子繁；邾庄公与夷射姑饮酒，阍乞肉而「夺之杖以敲之」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **214/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **215/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
