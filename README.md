@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：昭公二十九年——齐使高张唁公而「称主君」，子家子「齐卑君矣，君祇辱焉」；昭公卖季氏之马、欲为死马作椟，而「从者病矣」；龙见于绛郊，蔡墨「官宿其业，其物乃至」「龙，水物也，水官弃矣」；冬铸刑鼎，仲尼「贵贱不愆，所谓度也」「民在鼎矣，何以尊贵」；《经》末书「冬十月，郓溃」
+- 当前：昭公三十年——《经》特书「公在乾侯」，「非公，且征过也」；郑游吉兼吊与送葬，以「小事大，大字小」「庆其加，而不讨其乏」「取备而已，以为礼也」对晋人之诘，「晋人不能诘」；楚封吴二公子于养，子西谏「视民如子，辛苦同之」，王不听；吴「防山以水之」灭徐；伍员献「三师以肄」「多方以误之」之策，「楚于是乎始病」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **210/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **211/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
