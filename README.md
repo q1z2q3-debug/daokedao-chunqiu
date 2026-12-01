@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公三年——邾庄公门台临廷，阍以瓶水沃廷而诬「夷射姑旋焉」，公「自投于床，废于炉炭，烂，遂卒」，「卞急而好洁，故及是」；鲜虞败晋师于平中，获观虎「恃其勇也」；子常索蔡侯之佩裘、唐侯之肃爽马，止二君三年，唐人窃马而「自拘于司败」，蔡侯归「及汉，执玉而沉」，质子于晋而请伐楚
+- 当前：定公四年（全书大篇）——召陵之会因荀寅「求货于蔡侯，弗得」而「不如辞蔡侯」，「假羽旄于郑」而「晋于是乎失诸侯」；皋鼬之盟子鱼论「以先王观之，则尚德也」「唯不尚年也」，乃长卫侯于蔡；蔡灭沈而楚围蔡，伍员为吴行人、伯嚭为吴大宰；柏举之战夫概王「以其属五千先击」，又「半济而后可击」，「食而从之」，五战及郢，吴入郢「以班处宫」；司马戌耻为禽而求「免吾首」，郧公辛「君命，天也」，子期似王而「以我与之」，随人「卜与之，不吉」而辞吴，鑢金「不敢以约为利」；终以伍员「我必复楚国」与申包胥「子能复之，我必能兴之」，哭秦庭七日、秦赋《无衣》而师出
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **216/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **217/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
