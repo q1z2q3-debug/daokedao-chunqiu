@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一年三念</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="86" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 安于之死</text>
+<rect x="60" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">梁婴父恶之</text>
+<text x="96" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">谗</text>
+<rect x="140" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="176" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不杀则赵得晋</text>
+<text x="176" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">能</text>
+<rect x="220" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="256" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">安于则发之</text>
+<text x="256" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">法</text>
+<rect x="300" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="336" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">赵孟患之</text>
+<text x="336" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">难</text>
+<rect x="380" y="98" width="72" height="60" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="416" y="118" font-size="5.2" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">我死而晋国宁</text>
+<text x="416" y="150" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">义</text>
+<rect x="460" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="496" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">缢而死</text>
+<text x="496" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">决</text>
+<rect x="540" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="576" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尸诸市，知伯盟</text>
+<text x="576" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">偿</text>
+<rect x="620" y="98" width="72" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="656" y="118" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祀安于于庙</text>
+<text x="656" y="150" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祀</text>
+<text x="60" y="176" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 檇李与夫差</text>
+<rect x="60" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="102" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">陈于檇李，吴阵</text>
+<text x="102" y="224" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">整</text>
+<text x="102" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阵</text>
+<rect x="152" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="194" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">死士再禽，不动</text>
+<text x="194" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">撼</text>
+<rect x="244" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="286" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">罪人三行自刭</text>
+<text x="286" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">戏</text>
+<rect x="336" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="378" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">师属之目，大败</text>
+<text x="378" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夺</text>
+<rect x="428" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="470" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">伤将指，卒于陉</text>
+<text x="470" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">殁</text>
+<rect x="520" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="562" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夫差使人立于庭</text>
+<text x="562" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">绳</text>
+<rect x="612" y="188" width="84" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="654" y="210" font-size="5.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三年乃报越</text>
+<text x="654" y="242" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">报</text>
+<text x="60" y="268" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 卫之羞与义</text>
+<rect x="60" y="280" width="120" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="120" y="304" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">召宋朝，会于洮</text>
+<text x="120" y="326" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">丑</text>
+<rect x="190" y="280" width="120" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="250" y="304" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">娄猪艾豭之歌</text>
+<text x="250" y="326" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">歌</text>
+<rect x="320" y="280" width="120" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="304" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三顾而速不进</text>
+<text x="380" y="326" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">止</text>
+<rect x="450" y="280" width="120" height="60" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="510" y="304" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">啼走，执手登台</text>
+<text x="510" y="326" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乱</text>
+<rect x="580" y="280" width="120" height="60" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="640" y="304" font-size="5.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">民保于信，吾以信义</text>
+<text x="640" y="326" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">守</text>
+<rect x="60" y="356" width="640" height="36" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="371" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一年三事，皆以「一念」为转：安于以一死定赵氏，句践以一瞬夺吴目，夫差以庭中一问记住杀父之仇，</text>
+<text x="76" y="384" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">蒯聩以一首野歌动杀心，而戏阳速以「许而弗为」守住自己的义。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我死而晋国宁，赵氏定</text>
+</svg>

@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公十三年——晋以卫贡五百家起乱：赵鞅杀邯郸午，范氏中行氏伐赵宫，赵鞅奔晋阳，五子谋逐三卿，二子伐公而败奔朝歌，赵鞅归于绛盟于公宫；卫公叔文子富而能臣，子戍骄而将乱。董安于曰「与其害于民，宁我独死」
+- 当前：定公十四年——董安于「我死而晋国宁，赵氏定，将焉用生」乃缢，赵氏定而祀于庙；越败吴于檇李，罪人三行自刭而师属之目，阖闾伤将指卒于陉，夫差立庭「而忘越王之杀而父乎」；卫世子蒯聩谋刺南子不成出奔宋，戏阳速「民保于信，吾以信义也」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **226/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **227/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
