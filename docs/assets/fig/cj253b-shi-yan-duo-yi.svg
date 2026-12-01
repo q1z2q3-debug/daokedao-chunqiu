@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">台、宝、肥</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="84" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 台：一只袜子</text>
+<rect x="60" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136.5" y="119" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">藉圃饮酒</text>
+<text x="136.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宴</text>
+<rect x="221" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297.5" y="119" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">袜而登席</text>
+<text x="297.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼</text>
+<rect x="382" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458.5" y="119" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">必断而足</text>
+<text x="458.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">詈</text>
+<rect x="543" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619.5" y="119" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">今日幸而后亡</text>
+<text x="619.5" y="139" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">惧</text>
+<text x="60" y="172" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 宝：叛徒选路</text>
+<rect x="60" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="120.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夺邑夺政</text>
+<text x="120.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">积</text>
+<rect x="189" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="249.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">久役三匠</text>
+<text x="249.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">近</text>
+<rect x="318" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="378.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">噪以攻公</text>
+<text x="378.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">变</text>
+<rect x="447" y="182" width="121" height="56" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="507.5" y="207" font-size="6.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众怒难犯</text>
+<text x="507.5" y="227" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诳</text>
+<rect x="576" y="182" width="121" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636.5" y="207" font-size="6.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">载宝以归</text>
+<text x="636.5" y="227" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夺</text>
+<text x="60" y="260" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 肥：君无戏言</text>
+<rect x="60" y="270" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136.5" y="295" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五梧之宴</text>
+<text x="136.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宴</text>
+<rect x="221" y="270" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297.5" y="295" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">武伯何肥</text>
+<text x="297.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">讥</text>
+<rect x="382" y="270" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458.5" y="295" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">季孙请饮彘</text>
+<text x="458.5" y="315" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">转</text>
+<rect x="543" y="270" width="153" height="56" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="619.5" y="295" font-size="7.2" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">食言多矣</text>
+<text x="619.5" y="315" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">隙</text>
+<rect x="60" y="336" width="640" height="36" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="351" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">卫侯「必断而足」以私怒为公令，哀公「食言多矣」以公事为私嘲——两句都在酒席上，都当众说。</text>
+<text x="76" y="364" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">离你最近的人，替你选路的人，也就是决定你去哪的人。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">是食言多矣，能无肥乎</text>
+</svg>
