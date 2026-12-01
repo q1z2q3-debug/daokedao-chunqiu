@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十四年（《春秋》绝笔）——西狩获麟，众人以为不祥赐虞人，仲尼曰「麟也」然后取之；小邾射欲使子路要之而子路辞「彼不臣而济其言，是义之也」；齐简公不听御鞅「陈阚不可并」而陈成子闭门迁公，需「事之贼也」，子我见杀于郭关，陈恒执公于舒州；甲午陈恒弑其君，孔子三日齐而请伐齐三，退曰「吾以从大夫之后也，故不敢不言」
+- 当前：哀公十五年——成叛于齐，武伯伐成不克遂城输；陈使公孙贞子吊吴，及良而卒，副使芋尹盖「事死如生，礼也」「无秽虐士」，奉尸入吴；子赣两番辞令，说公孙宿「周公之孙犹思不义」、说陈成子「齐因其病取讙与阐」，成子病之乃归成；卫蒯聩入，浑良夫蒙衣而乘，孔姬杖戈舆豭，迫孔悝强盟登台；子羔「弗及，不践其难」去，子路「食焉，不辟其难」入，「利其禄，必救其患」，断缨而「君子死，冠不免」，结缨而死；孔子曰「柴也其来，由也死矣」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **242/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **243/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
