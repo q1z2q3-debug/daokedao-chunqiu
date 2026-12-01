@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：昭公三十一年——季孙「练冠麻衣跣行」伏对荀跞，四层递降；子家子「一惭之不忍，而终身惭乎」，昭公「诺」而誓「有如河」，荀跞掩耳而走，「君怒未怠，子姑归祭」；子家子献「一乘入鲁师」之策而「众从者胁公，不得归」；黑肱以滥来奔，君子论名「欲盖而名章」「微而显，婉而辨」；史墨占梦「吴其入郢乎，终亦弗克」
+- 当前：昭公三十二年（昭公卷终）——「不能外内，又不能用其人」，公疾遍赐而大夫不受，子家子受之而反赐于府人「吾不敢逆君命也」，「公薨于乾侯」而「言失其所也」；天子请城成周「闵闵焉如农夫之望岁」，范献子「与其戍周，不如城之」，魏子南面而彪傒讥「干位以令大事」，士弥牟营成周十二计「属役赋丈，书以授帅」；赵简子问史墨，答「物生有两……皆有贰也」「鲁君世从其失，季氏世修其勤，民忘君矣」「社稷无常奉，君臣无常位」「慎器与名，不可以假人」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **212/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **213/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
