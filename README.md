@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：昭公三十年——《经》特书「公在乾侯」，「非公，且征过也」；郑游吉兼吊与送葬，以「小事大，大字小」「庆其加，而不讨其乏」「取备而已，以为礼也」对晋人之诘，「晋人不能诘」；楚封吴二公子于养，子西谏「视民如子，辛苦同之」，王不听；吴「防山以水之」灭徐；伍员献「三师以肄」「多方以误之」之策，「楚于是乎始病」
+- 当前：昭公三十一年——季孙「练冠麻衣跣行」伏对荀跞，四层递降；子家子「一惭之不忍，而终身惭乎」，昭公「诺」而誓「有如河」，荀跞掩耳而走，「君怒未怠，子姑归祭」；子家子献「一乘入鲁师」之策而「众从者胁公，不得归」；黑肱以滥来奔，君子论名「欲盖而名章」「微而显，婉而辨」；史墨占梦「吴其入郢乎，终亦弗克」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **211/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **212/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
