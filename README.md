@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公七年——齐归郓阳关而阳虎居之以为政，卫侯欲叛晋而私请齐「执结以侵我」，宵袭齐师之谋泄而公敛处父曰「虎不图祸，而必死」，敬王入于王城。
+- 当前：定公八年——阳州门下传观六钧之弓而「尽客气也」，鄟泽之盟涉佗捘卫侯之手而卫叛晋，阳虎欲去三桓而蒲圃之变，林楚「不敢爱死，惧不免主」而车适孟氏，阳虎取宝玉大弓入讙阳关以叛。
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **220/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **221/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
