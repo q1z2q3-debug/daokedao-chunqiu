@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公四年——蔡昭侯「将如吴」而诸大夫恐其又迁，逐而射之，入于家人而卒；文之锴「如墙而进」杀公孙翩；楚三句假话袭梁及霍、一场占卜执蛮子赤，赵孟「必速与之」，致邑立宗尽俘其民；晋邯郸降，荀寅奔鲜虞
+- 当前：哀公五年——晋围柏人，王生恶张柳朔而举之，「私仇不及公，好不废过，恶不去善」，张柳朔「我将止死，王生授我矣」遂死于柏人；齐景公「亦姑谋乐，何忧于无君」，立荼而置群公子于莱，莱人歌「何党之乎」；郑驷秦陈卿车服被杀，子思「不守其位，而能久者鲜矣」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **232/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **233/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
