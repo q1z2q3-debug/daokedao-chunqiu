@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公十五年——定公卷终。子贡观邾隐公与定公执玉之容，「夫礼，死生存亡之体也」，断二君皆有死亡；五月壬申公薨于高寝，仲尼曰「赐不幸言而中，是使赐多言者也」；楚灭胡；姒氏不称夫人，葬定公雨不克襄事「礼也」，城漆「不时告」。定公卷（CJ214–CJ228）自此毕
+- 当前：哀公元年——哀公卷始。楚围蔡报柏举，蔡请迁于吴；夫差败越于夫椒，越以甲楯五千保会稽而求和，伍员谏「树德莫如滋，去疾莫如尽」不听，退言「二十年之外，吴其为沼乎」；逢滑论陈「视民如伤，是其福也；以民为土芥，是其祸也」；子西数阖闾之俭与夫差之侈，「夫先自败也已，安能败我」
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **228/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **229/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
