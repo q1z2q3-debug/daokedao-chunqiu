@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">邾、甬、老</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="84" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 邾：一状告吴</text>
+<rect x="60" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136" y="119" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">邾隐公奔越</text>
+<text x="136" y="139" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">奔</text>
+<rect x="221" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297" y="119" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执父立子</text>
+<text x="297" y="139" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">告</text>
+<rect x="382" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458" y="119" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">越人归之</text>
+<text x="458" y="139" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">归</text>
+<rect x="543" y="94" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619" y="119" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大子革奔越</text>
+<text x="619" y="139" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">避</text>
+<text x="60" y="172" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 吴：三个字之终</text>
+<rect x="60" y="182" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136" y="207" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">丁卯越灭吴</text>
+<text x="136" y="227" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">灭</text>
+<rect x="221" y="182" width="153" height="56" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="297" y="207" font-size="7.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">请居甬东</text>
+<text x="297" y="227" font-size="9.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">请</text>
+<rect x="382" y="182" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458" y="207" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">辞曰孤老矣</text>
+<text x="458" y="227" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">辞</text>
+<rect x="543" y="182" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619" y="207" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乃缢</text>
+<text x="619" y="227" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">死</text>
+<text x="60" y="260" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 回环：不杀两次</text>
+<rect x="60" y="270" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136" y="295" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夫椒不杀句践</text>
+<text x="136" y="315" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">赦</text>
+<rect x="221" y="270" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297" y="295" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二十年后</text>
+<text x="297" y="315" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二十</text>
+<rect x="382" y="270" width="153" height="56" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="458" y="295" font-size="7.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">焉能事君</text>
+<text x="458" y="315" font-size="9.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">拒</text>
+<rect x="543" y="270" width="153" height="56" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619" y="295" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">越人以归</text>
+<text x="619" y="315" font-size="9.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">终</text>
+<rect x="60" y="336" width="640" height="36" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="351" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二十年前他不杀句践，二十年后句践不杀他——两次都是「不杀」，两次都用了一个「请」字。</text>
+<text x="76" y="364" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第一次是失策，第二次是分寸；而两次都落在同一个人身上。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">孤老矣，焉能事君</text>
+</svg>
