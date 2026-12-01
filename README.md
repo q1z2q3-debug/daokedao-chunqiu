@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公十四年——董安于「我死而晋国宁，赵氏定，将焉用生」乃缢，赵氏定而祀于庙；越败吴于檇李，罪人三行自刭而师属之目，阖闾伤将指卒于陉，夫差立庭「而忘越王之杀而父乎」；卫世子蒯聩谋刺南子不成出奔宋，戏阳速「民保于信，吾以信义也」
+- 当前：定公十五年——定公卷终。子贡观邾隐公与定公执玉之容，「夫礼，死生存亡之体也」，断二君皆有死亡；五月壬申公薨于高寝，仲尼曰「赐不幸言而中，是使赐多言者也」；楚灭胡；姒氏不称夫人，葬定公雨不克襄事「礼也」，城漆「不时告」。定公卷（CJ214–CJ228）自此毕
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **227/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **228/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
