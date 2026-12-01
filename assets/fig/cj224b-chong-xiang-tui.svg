@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">宠、叛、离</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="86" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 宋乱之成</text>
+<rect x="60" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="122" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">辰等自陈入于萧以叛</text>
+<text x="131" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">据</text>
+<rect x="218" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="122" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐大心自曹入于萧</text>
+<text x="289" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">导</text>
+<rect x="376" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="122" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大为宋患</text>
+<text x="447" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">果</text>
+<rect x="534" y="98" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="122" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宠向魋故也</text>
+<text x="605" y="146" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">因</text>
+<text x="60" y="178" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 鲁郑之平</text>
+<rect x="60" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="214" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">冬，及郑平</text>
+<text x="131" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">转</text>
+<rect x="218" y="190" width="143" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="289" y="214" font-size="5.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">始叛晋也</text>
+<text x="289" y="238" font-size="6.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">离</text>
+<rect x="376" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="214" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">叔还如郑莅盟</text>
+<text x="447" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">实</text>
+<rect x="534" y="190" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="214" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宋乐大心出奔曹</text>
+<text x="605" y="238" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">外</text>
+<text x="60" y="272" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 前因回望（上年之事）</text>
+<rect x="60" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="308" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取白马，朱其尾鬣</text>
+<text x="131" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">私</text>
+<rect x="218" y="284" width="143" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="289" y="308" font-size="5.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公闭门而泣，目尽肿</text>
+<text x="289" y="332" font-size="6.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">溺</text>
+<rect x="376" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="308" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">是我迋吾兄也</text>
+<text x="447" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">愧</text>
+<rect x="534" y="284" width="143" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="308" font-size="5.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四马既失，四人皆奔</text>
+<text x="605" y="332" font-size="6.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">散</text>
+<rect x="60" y="362" width="640" height="32" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="377" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">此年经传皆简：经五条（入萧以叛、夏四月、乐大心入萧、及郑平、叔还莅盟），传仅二段。简处最见大势：</text>
+<text x="76" y="389" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宋乱在内，鲁叛在外。郑为晋仇，平郑即去晋；鲁之去晋，自此始。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">宠向魋故也</text>
+</svg>

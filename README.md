@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：定公十年——齐鲁始平，夹谷之会孔丘相，犁弥误算「知礼而无勇」而莱人劫君，孔丘以「裔不谋夏，夷不乱华，俘不干盟，兵不逼好」退之；盟书加甲车三百乘而以「反我汶阳之田」对，齐归三邑；郈之乱以工师驷赤一首诗而收。
+- 当前：定公十一年——经传皆简，宋辰及仲佗、石彄、公子地自陈入于萧以叛，乐大心自曹从之，「大为宋患，宠向魋故也」；鲁冬及郑平而「始叛晋也」，叔还如郑莅盟
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **223/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **224/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
