@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公九年——许瑕求邑请外取而围宋雍丘，皇瑗每日迁舍垒合郑师哭，宋取郑师「使有能者无死」；赵鞅卜救郑遇水适火，三史一筮四道否决，史赵「如川之满，不可游也」而遂止；吴城邗沟通江淮，冬使来儆师伐齐
+- 当前：哀公十年——公会吴邾郯伐齐南鄙，齐人弑悼公赴于师，吴子三日哭于军门之外，徐承舟师自海败还；赵鞅伐齐「吾卜于此起兵，事不再令，卜不袭吉，行也」；楚子期伐陈，吴延州来季子救陈，谓「二君不务德而力争诸侯，民何罪焉？我请退，以为子名，务德而安民」乃还
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **237/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **238/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
