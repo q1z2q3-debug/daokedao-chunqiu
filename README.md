@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公二十六年（CJ254）已刊，断语「纵之，使盈其罪」；已成 254/255。
+- 当前：全书 255 篇已毕（哀公二十七年终篇，断语「知伯贪而愎，故韩、魏反而丧之」）。
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **254/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **255/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
