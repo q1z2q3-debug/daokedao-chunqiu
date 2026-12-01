@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公十八年——宋杀皇瑗而公闻其情，复皇氏之族、使皇缓为右师；巴人围鄾，初卜「如志」，惠王「宁如志，何卜焉」，寝尹工尹勤先君者，败巴师于鄾而封子国于析，君子曰「惠王知志」「圣人不烦卜筮」；卫石圃逐君起，辄自齐复归，逐石圃而复石魋与大叔遗
+- 当前：哀公十九年——越人侵楚「以误吴也」，楚公子庆、公孙宽追至冥而不及；沈诸梁伐东夷，三夷男女盟于敖；叔青如京师，敬王崩
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **246/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **247/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
