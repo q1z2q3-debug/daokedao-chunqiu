@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">师、邾、礼、越</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="82" font-size="10.0" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 师：借名取廪丘</text>
+<rect x="60" y="90" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136.5" y="112" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乞灵于臧氏</text>
+<text x="136.5" y="130" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名</text>
+<rect x="221" y="90" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297.5" y="112" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">臧石取廪丘</text>
+<text x="297.5" y="130" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">半</text>
+<rect x="382" y="90" width="153" height="48" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="458.5" y="112" font-size="7.2" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君卑政暴</text>
+<text x="458.5" y="130" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">料</text>
+<rect x="543" y="90" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619.5" y="112" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">饩牛太史谢</text>
+<text x="619.5" y="130" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼</text>
+<text x="60" y="156" font-size="10.0" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 邾：十四个字</text>
+<rect x="60" y="164" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136.5" y="186" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">邾子又无道</text>
+<text x="136.5" y="204" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">暴</text>
+<rect x="221" y="164" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297.5" y="186" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">越人执之归</text>
+<text x="297.5" y="204" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执</text>
+<rect x="382" y="164" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458.5" y="186" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">立公子何</text>
+<text x="458.5" y="204" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">立</text>
+<rect x="543" y="164" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619.5" y="186" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">何亦无道</text>
+<text x="619.5" y="204" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">环</text>
+<text x="60" y="230" font-size="10.0" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 礼：有与没有</text>
+<rect x="60" y="238" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136.5" y="260" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">嬖母将立</text>
+<text x="136.5" y="278" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">私</text>
+<rect x="221" y="238" width="153" height="48" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="297.5" y="260" font-size="7.2" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">衅夏对曰无之</text>
+<text x="297.5" y="278" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">界</text>
+<rect x="382" y="238" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458.5" y="260" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">娶薛商齐</text>
+<text x="458.5" y="278" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有</text>
+<rect x="543" y="238" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619.5" y="260" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">国人始恶之</text>
+<text x="619.5" y="278" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失</text>
+<text x="60" y="304" font-size="10.0" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四 越：借力之险</text>
+<rect x="60" y="312" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="136.5" y="334" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公如越得适郢</text>
+<text x="136.5" y="352" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">私</text>
+<rect x="221" y="312" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="297.5" y="334" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">将妻公多地</text>
+<text x="297.5" y="352" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">饵</text>
+<rect x="382" y="312" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="458.5" y="334" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">季孙惧</text>
+<text x="458.5" y="352" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">惧</text>
+<rect x="543" y="312" width="153" height="48" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="619.5" y="334" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纳赂乃止</text>
+<text x="619.5" y="352" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贿</text>
+<rect x="60" y="366" width="640" height="32" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="381" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「不合礼」尚有变通余地，「礼里没有」则无处可准——能说「无之」的宗官，比什么都能通融的更护国。</text>
+<text x="76" y="394" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">哀公三界皆越：婚娶、君臣、邦交；礼既失效，贿便上场。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">若以妾为夫人，则固无其礼也</text>
+</svg>
