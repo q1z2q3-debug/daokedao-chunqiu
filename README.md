@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公六年——楚昭王卜战卜退皆不吉而「死一也，其死仇乎」，让国五辞，攻大冥卒于城父；赤鸟夹日不肯禳、河为祟不肯祭，「祭不越望」，孔子许以「由己率常」；齐陈乞「莫如尽灭之」而逐高国、立阳生，终杀孺子于野幕
+- 当前：哀公七年——鄫之会吴征百牢，景伯言「上物不过十二」而卒与之，子贡辞太宰嚭「畏大国也」；季康子谋伐邾，景伯「背大国不信，伐小国不仁」「民保于城，城保于德」，不听而伐之，及范门犹闻钟声，以邾子益来；茅夷鸿束帛乘韦请救于吴「八百乘君之贰，六百乘君之私」，吴子从之；曹公孙彊获白雁以进，言霸说而背晋奸宋
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **234/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **235/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
