@@ -90,7 +90,7 @@ def build_svg():
     f.t(60, 386, "同一年：一处借来王师，一处改掉一个字，一处只剩一把刀", 9.5, BR, "start")
 
     f.t(60, 412, "笔之三改：不称侵伐　·　书「来战」　·　先齐、卫依王爵", 9.5, LG, "start")
-    f.t(60, 432, "事实未动，责任的朝向已反", 9, BR, "start")
+    f.t(60, 424, "事实未动，责任的朝向已反", 9, BR, "start")
 
     f.concl("辞立则师有名，辞亡则斗无休")
     return f.save(os.path.join(ROOT, "assets", "fig"))

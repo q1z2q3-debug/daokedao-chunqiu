@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：全书 255 篇已毕（哀公二十七年终篇，断语「知伯贪而愎，故韩、魏反而丧之」）。
+- 当前：全书 255 篇已毕，v0.9.1 全量校对（512 阅读页零越栏、双图 510 张零压字，体例 255/255 归一）。
 
 ## 一、体例
 

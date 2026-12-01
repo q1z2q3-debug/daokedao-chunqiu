@@ -103,7 +103,7 @@ def build_svg():
     f.rect(60, 374, 640, 34, stroke=BR, fill="#FCFAF6")
     f.t(76, 396, "楚子曰「孤之罪也」，皆免之——事前未用刑，事后揽罪于己", 9, INK, "start")
 
-    f.t(60, 428, "一场败仗不是打输的，是一路走输的：形→政→军→败", 9, BR, "start")
+    f.t(60, 420, "一场败仗不是打输的，是一路走输的：形→政→军→败", 9, BR, "start")
 
     f.concl("趾高者心不固，刑谏者耳先亡")
     return f.save(os.path.join(ROOT, "assets", "fig"))
