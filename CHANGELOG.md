@@ -2,6 +2,8 @@
 
 ## v0.9.1　2026-12-02　全书校对版
 
+- **APK 闪退修复**：`MainActivity.java` 的 `package __PACKAGE__` 与 `__PAPER__` 占位符未替换，编出的活动类为 `__PACKAGE__.MainActivity`，与清单 `com.runze.daokedaochunqiu.MainActivity` 不符，启动即 ActivityNotFound；`build_apk.sh` 增占位替换（包名取 config、纸色取 `paper`），重出包 dex 内类名核对一致。
+
 - 全量版式审计：255 篇章页 + 255 张故事图 HTML + 255 张义理图 SVG + index/book，共 512 个阅读页，浏览器实测文字包围盒（getBBox / getClientRects / scrollWidth）无越栏、无裁切、无块重叠、无图未载、无残留占位。
 - 义理图修线 2 张：`cj021b-ci-li-yu-wu-yan.svg`（末行说明 432→424）、`cj024b-zhi-gao-yu-xing-jian.svg`（结论行 428→420），均回退至 y430 正文线以内。
 - 排版修正：段落末全角收引号在 Chromium 中悬挂出盒约 2.5px，`_style.css` / `_shell_book.html` 的 `p` 增 `padding-right:9px` 兜住悬挂，全部章页回归零越栏。
