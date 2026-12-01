@@ -4,7 +4,7 @@
 
 - 站点：<https://q1z2q3-debug.github.io/daokedao-chunqiu/>
 - 仓库：<https://github.com/q1z2q3-debug/daokedao-chunqiu>
-- 当前：哀公二年——卫灵公卒而子南两辞，立「亡人之子辄」，赵鞅伪为卫逆者哭而入戚；铁之战赵简子誓师「克敌者上大夫受县，下大夫受郡，士田十万，庶人、工、商遂，人臣、隶、圉免」，又自罚「桐棺三寸，无入于兆」；蒯聩祷「无绝筋，无折骨，无面伤」；公孙尨以徒五百取蠭旗「请报主德」；蔡迁州来
+- 当前：哀公三年——司铎火逾公宫，桓僖之庙灾；南宫敬叔出御书、子服景伯出礼书、季桓子命藏象魏「旧章不可亡也」，孔子在陈断「其桓、僖乎」；季孙遗言「无死」，子生而被杀，正常奔卫；苌弘见杀，赵鞅围朝歌
 
 ## 一、体例
 
@@ -53,7 +53,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 三 | 诗经 | <https://q1z2q3-debug.github.io/daokedao-shijing/> | 190/305 |
 | 四 | 尚书 | <https://q1z2q3-debug.github.io/daokedao-shangshu/> | 58 篇 |
 | 五 | 礼记 | <https://q1z2q3-debug.github.io/daokedao-liji/> | 448 课 |
-| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **230/255** |
+| 六 | **春秋** | <https://q1z2q3-debug.github.io/daokedao-chunqiu/> | **231/255** |
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |

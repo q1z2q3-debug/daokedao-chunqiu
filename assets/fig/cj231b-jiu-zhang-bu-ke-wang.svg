@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">书、人、章</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="86" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一 火场上的次序</text>
+<rect x="60" y="98" width="84" height="64" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="102" y="118" font-size="5.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">皆曰顾府</text>
+<text x="102" y="152" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众</text>
+<rect x="152" y="98" width="84" height="64" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="194" y="118" font-size="5.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">出御书</text>
+<text x="194" y="152" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">南宫</text>
+<rect x="244" y="98" width="84" height="64" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="286" y="118" font-size="5.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">出礼书</text>
+<text x="286" y="152" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">景伯</text>
+<rect x="336" y="98" width="84" height="64" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="378" y="118" font-size="5.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">驾乘车</text>
+<text x="378" y="152" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">文伯</text>
+<rect x="428" y="98" width="84" height="64" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="470" y="118" font-size="5.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">立于象魏之外</text>
+<text x="470" y="152" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">桓子</text>
+<rect x="520" y="98" width="84" height="64" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="562" y="118" font-size="5.0" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">伤人则止</text>
+<text x="562" y="152" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">财可为也</text>
+<rect x="612" y="98" width="84" height="64" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="654" y="118" font-size="5.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">命藏象魏</text>
+<text x="654" y="152" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">章</text>
+<text x="60" y="182" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二 旧章与遗孤</text>
+<rect x="60" y="194" width="118" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="119" y="216" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">旧章不可亡也</text>
+<text x="119" y="248" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">法存</text>
+<rect x="190" y="194" width="118" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="249" y="216" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无备而官办，犹拾瀋</text>
+<text x="249" y="248" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">讥</text>
+<rect x="320" y="194" width="118" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="379" y="216" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去表之槀，道还公宫</text>
+<text x="379" y="248" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">工</text>
+<rect x="450" y="194" width="118" height="62" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="509" y="216" font-size="5.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">男也则以告而立之</text>
+<text x="509" y="248" font-size="5.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">程</text>
+<rect x="580" y="194" width="118" height="62" fill="#FBEAE6" stroke="#994433" stroke-width="1.0"/>
+<text x="639" y="216" font-size="5.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">则或杀之矣</text>
+<text x="639" y="248" font-size="5.8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">人亡</text>
+<text x="60" y="276" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三 周与晋</text>
+<rect x="60" y="288" width="143" height="58" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="131" y="313" font-size="5.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">苌弘事刘文公，周与范氏</text>
+<text x="131" y="333" font-size="5.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">党</text>
+<rect x="218" y="288" width="143" height="58" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="289" y="313" font-size="5.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">赵鞅以为讨，周人杀苌弘</text>
+<text x="289" y="333" font-size="5.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">谢</text>
+<rect x="376" y="288" width="143" height="58" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="447" y="313" font-size="5.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">荀寅犯师而出，奔邯郸</text>
+<text x="447" y="333" font-size="5.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">出</text>
+<rect x="534" y="288" width="143" height="58" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="605" y="313" font-size="5.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">赵鞅杀士皋夷</text>
+<text x="605" y="333" font-size="5.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">族</text>
+<rect x="60" y="358" width="640" height="34" fill="#FCFAF6" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="76" y="373" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一场火是一道考题：先救什么，就露出什么。众人先抢府库，士先抢书，执政先救人与藏法；</text>
+<text x="76" y="386" font-size="5.6" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而同一国之内，遗孤却被人杀死——旧章存而人亡，是此年最痛的一笔。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">旧章不可亡也</text>
+</svg>
