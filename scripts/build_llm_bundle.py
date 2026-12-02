@@ -102,12 +102,17 @@ lines = ['# 润泽说 道可道之春秋', '',
          '2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），'
          '对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。', '',
          '3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；'
-         '回链可用 `page`/`story`/`fig`（Pages），或 `page_raw_html`/`story_raw_html`/`fig_raw_svg`（GitHub raw）。',
+         '回链分两种：机读取文本走 raw（`md_raw`/`page_raw_html`/`fig_raw_svg`，纯文本、跨环境稳）；'
+         '人要看图必须走 Pages（`story`/`fig`）——raw 的 html/svg 以 text/plain 返回，打开是源码不是画面。',
          '4. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。', '',
          '## 已知限制', '',
          '- 单篇 md 内两处图以 Markdown 链接给出（raw），SVG 本体在 `fig_raw_svg`。',
          '- `fig`（SVG）为 760×540；故事图页内联高度按 1560 px 预留（`story_min_height`）。',
-         '- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。', '',
+         '- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。',
+         '- 故事图是 HTML：给读者看必须用 `story`（Pages）；把 `story_raw_html` 贴进渲染器只会得到源码。', '',
+         '## 授权与签名', '',
+         '- APK 长期沿用 debug 证书（SHA-256 `920f4efa…`），不做正式 release 证书；'
+         '代价是保留 `.debug.keystore` 即可覆盖升级，keystore 丢失则同包名无法直升。', '',
          '## 入口', '',
          '- 合卷：%sbook/FULL.md' % RAW,
          '- 索引：%sbook/index.json' % RAW,

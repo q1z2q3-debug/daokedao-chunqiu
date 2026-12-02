@@ -64,3 +64,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 | 七 | 论语 | <https://q1z2q3-debug.github.io/daokedao-lunyu/> | 511 课 |
 | 八 | 孟子 | <https://q1z2q3-debug.github.io/daokedao-mengzi/> | 260 章 |
 | — | 系列总站 | <https://q1z2q3-debug.github.io/runze-daokedao/> | 导航、对照 |
+
+## 六、签名
+
+APK 长期沿用 debug 证书（证书 SHA-256 `920f4efa5c415f48fdf94b3a103a45e2e6850eeabd9cd33aa83eb42b01f20630`），不另做正式 release 证书。包名 `com.runze.daokedaochunqiu` 固定，故覆盖升级依赖同一枚 `.debug.keystore`——该文件需长期保留，丢失后同包名无法直升。仓外备份：`_keys/chunqiu-debug.keystore`（SHA-256 `bea94127…72d3b5`）。
