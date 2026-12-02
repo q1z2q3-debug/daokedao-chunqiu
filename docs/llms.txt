@@ -2,11 +2,13 @@
 
 > 《春秋》经传通释读本：十二公、二百五十五年、二百五十五篇；每篇固定十四节，经依《十三经注疏》本，传用《左传》，异说入「存疑」。
 
-## 怎么取（先读这三行再动手）
+## 怎么取（先读这四条再动手）
 
 1. 通读：读 `FULL.md`（约 5.6 MB；篇 `##`、节 `###`，可按 index 的字节偏移定点切）。
-2. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链可用 `page`/`story`/`fig`（Pages），或 `page_raw_html`/`story_raw_html`/`fig_raw_svg`（GitHub raw）。
-3. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。
+2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。
+
+3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链可用 `page`/`story`/`fig`（Pages），或 `page_raw_html`/`story_raw_html`/`fig_raw_svg`（GitHub raw）。
+4. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。
 
 ## 已知限制
 

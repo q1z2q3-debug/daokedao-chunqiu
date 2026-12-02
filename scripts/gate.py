@@ -53,6 +53,17 @@ if os.path.exists('book/index.json'):
         if not seg.startswith('## ' + c['id']):
             fails.append('index 偏移错位：%s 处为 %r' % (c['id'], seg))
             break
+    for c in d['chapters']:
+        secs = c.get('sections_index') or []
+        if len(secs) != 14:
+            fails.append('节数 %s = %d ≠ 14' % (c['id'], len(secs)))
+            break
+        if not raw[secs[0]['start']:secs[0]['start'] + 4].startswith(b'### '):
+            fails.append('节偏移错位：%s 首节为 %r' % (c['id'], raw[secs[0]['start']:secs[0]['start'] + 8]))
+            break
+        if secs[-1]['end'] > c['full_end']:
+            fails.append('节越篇界：%s' % c['id'])
+            break
     if len(d['chapters']) != 255:
         fails.append('index.json 条目 %d ≠ 255' % len(d['chapters']))
 

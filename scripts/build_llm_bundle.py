@@ -57,6 +57,14 @@ for c in chs:
     start = offset
     buf += chunk
     offset += len(chunk.encode())
+    heads = list(re.finditer(r'^### (.+)$', chunk, re.M))
+    secs = []
+    for i, m in enumerate(heads):
+        h_start = start + len(chunk[:m.start()].encode())
+        h_end = start + len(chunk[:(heads[i + 1].start() if i + 1 < len(heads) else len(chunk))].encode())
+        label = m.group(1).strip()
+        no, _, ttl = label.partition('　')
+        secs.append({'no': no, 'title': (ttl or label), 'start': h_start, 'end': h_end})
     dm = re.search(r'本篇题目：\*\*(.*?)\*\*', body)
     slug = c['id'].lower()
     fslug = fig_slug(c['id'])
@@ -74,12 +82,14 @@ for c in chs:
         'fig_raw_svg': (RAW + 'assets/fig/' + fslug) if fslug else '',
         'fig_width': 760, 'fig_height': 540, 'story_min_height': 1560,
         'full_start': start, 'full_end': offset,
+        'sections_index': secs,
     })
 
 open('book/FULL.md', 'w', encoding='utf-8').write(buf)
 json.dump({'book': '润泽说 道可道之春秋', 'version': ver, 'count': len(index),
            'license': 'CC BY-NC-SA 4.0', 'author': '润泽（Runze）',
            'full': RAW + 'book/FULL.md', 'full_bytes': os.path.getsize('book/FULL.md'),
+           'section_total': sum(len(c['sections_index']) for c in index),
            'sections': SECTIONS, 'dukes': {k: len(v) for k, v in by_duke.items()},
            'chapters': index},
           open('book/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -87,11 +97,13 @@ json.dump({'book': '润泽说 道可道之春秋', 'version': ver, 'count': len(
 lines = ['# 润泽说 道可道之春秋', '',
          '> 《春秋》经传通释读本：十二公、二百五十五年、二百五十五篇；每篇固定十四节，'
          '经依《十三经注疏》本，传用《左传》，异说入「存疑」。', '',
-         '## 怎么取（先读这三行再动手）', '',
+         '## 怎么取（先读这四条再动手）', '',
          '1. 通读：读 `FULL.md`（约 5.6 MB；篇 `##`、节 `###`，可按 index 的字节偏移定点切）。',
-         '2. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；'
+         '2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），'
+         '对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。', '',
+         '3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；'
          '回链可用 `page`/`story`/`fig`（Pages），或 `page_raw_html`/`story_raw_html`/`fig_raw_svg`（GitHub raw）。',
-         '3. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。', '',
+         '4. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。', '',
          '## 已知限制', '',
          '- 单篇 md 内两处图以 Markdown 链接给出（raw），SVG 本体在 `fig_raw_svg`。',
          '- `fig`（SVG）为 760×540；故事图页内联高度按 1560 px 预留（`story_min_height`）。',
