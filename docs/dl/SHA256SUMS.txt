@@ -1,1 +1,1 @@
-c7a3228c4f9028f061c3a672bd0792d52ae60ac35dc6e2f65425d4dc62020deb  daokedao-chunqiu-v0.9.1.apk
+5d531bfe8ec495934a3f4435629cfa3499347afa7c30dec0893f071f4cac4093  daokedao-chunqiu-v0.9.2.apk

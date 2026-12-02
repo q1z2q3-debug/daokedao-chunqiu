@@ -29,6 +29,21 @@ def _build_date():
 
 
 DATE = _build_date()
+
+
+def _apk_info():
+    cands = sorted(glob.glob(os.path.join(ROOT, "dist", "daokedao-chunqiu-*.apk")),
+                   key=lambda p: [int(x) for x in os.path.basename(p).split("-v")[1].split(".apk")[0].split(".")])
+    if not cands:
+        return "daokedao-chunqiu.apk", "—", "—"
+    p = cands[-1]
+    mb = os.path.getsize(p) / 1048576.0
+    import hashlib
+    sha = hashlib.sha256(open(p, 'rb').read()).hexdigest()
+    return os.path.basename(p), ("%.1f MB" % mb), sha[:8]
+
+
+APK_NAME, APK_SIZE, APK_SHA = _apk_info()
 CSS = open(os.path.join(ROOT, "scripts/_style.css"), encoding="utf-8").read()
 CSS += "\n.wrap table.t{width:100%;table-layout:fixed}\n.wrap table.t td,.wrap table.t th{word-break:break-word}\n"
 book = os.path.join(ROOT, "book")
@@ -75,7 +90,8 @@ for name, fn in SECTIONS:
 TPL = open(os.path.join(ROOT, "scripts/_shell_book.html"), encoding="utf-8").read()
 SHELL = (TPL.replace("__COVER__", COVER).replace("__FRONTIS__", FRONTIS)
             .replace("__BODY__", "\n".join(body))
-            .replace("__VER__", VER).replace("__DATE__", DATE))
+            .replace("__VER__", VER).replace("__DATE__", DATE)
+            .replace("__APK__", APK_NAME).replace("__APKSZ__", APK_SIZE))
 os.makedirs(docs, exist_ok=True)
 open(os.path.join(docs, "book.html"), "w", encoding="utf-8").write(SHELL)
 
@@ -112,8 +128,8 @@ INDEX = """<!DOCTYPE html>
 <p><a href="book.html">▸ 进入卷首（封面 · 扉页 · 前言 · 序 · 体例 · 篇目表）</a></p>
 <p class="t">已成 %d 篇 / 共 %d 篇　·　v%s</p>
 <!-- apk-dl:start -->
-<div class="apk-dl"><p><a class="apk-btn" href="dl/daokedao-chunqiu-v0.9.1.apk">下载安卓安装包（APK）↓　8.2 MB</a></p>
-<p class="note">零权限、断网可读，含 255 篇全文与 510 张图；校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS</a>（SHA-256 8603ac3b…）。</p></div>
+<div class="apk-dl"><p><a class="apk-btn" href="dl/__APK__">下载安卓安装包（APK）↓　__APKSZ__</a></p>
+<p class="note">零权限、断网可读，含 255 篇全文与 510 张图；校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS</a>（SHA-256 __APKSHA__…）。</p></div>
 <!-- apk-dl:end -->
 <h2>已成篇目</h2>
 %s
@@ -124,6 +140,8 @@ INDEX = """<!DOCTYPE html>
 </html>
 """ % (CSS, done, total, VER, grp_html, VER, DATE, REPO)
 
+INDEX = (INDEX.replace("__APK__", APK_NAME).replace("__APKSZ__", APK_SIZE)
+         .replace("__APKSHA__", APK_SHA))
 open(os.path.join(docs, "index.html"), "w", encoding="utf-8").write(INDEX)
 open(os.path.join(docs, "robots.txt"), "w", encoding="utf-8").write(
     "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE)
