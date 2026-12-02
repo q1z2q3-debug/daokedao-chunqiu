@@ -12,7 +12,15 @@ FIG = os.path.join(ROOT, "assets", "fig")
 DOCS = os.path.join(ROOT, "docs")
 SITE = "https://q1z2q3-debug.github.io/daokedao-chunqiu"
 VER = open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
-DATE = datetime.date.today().isoformat()
+def _build_date():
+    try:
+        return subprocess.check_output(['git', 'log', '-1', '--format=%cd', '--date=short'],
+                                       text=True).strip() or datetime.date.today().isoformat()
+    except Exception:
+        return datetime.date.today().isoformat()
+
+
+DATE = _build_date()
 
 EXTRA = """
 table{border-collapse:collapse;margin:18px 0;font-size:14.5px;line-height:1.8;width:100%}
@@ -156,6 +164,9 @@ def main():
                 n_story += 1
         print("故事图另存 %d 张到 docs/fig" % n_story)
     print("章页 %d 张：%s" % (len(pages), "、".join(pages) or "无"))
+    rc = subprocess.call([sys.executable, "scripts/gate.py"])
+    if rc:
+        raise SystemExit("守门未过，产物不得发布")
 
 
 if __name__ == "__main__":

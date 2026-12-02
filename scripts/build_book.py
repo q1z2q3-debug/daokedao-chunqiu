@@ -6,6 +6,7 @@
 产出：docs/book.html（封面·扉页·前言·序·体例·篇目表）、docs/index.html（目录入口）
 用法：python3 scripts/build_book.py
 """
+from datetime import date
 import glob
 import json
 import os
@@ -19,7 +20,15 @@ import daokedao_book as kit  # noqa: E402
 SITE = "https://q1z2q3-debug.github.io/daokedao-chunqiu"
 REPO = "https://github.com/q1z2q3-debug/daokedao-chunqiu"
 VER = open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
-DATE = "2026-11-28"
+def _build_date():
+    try:
+        return subprocess.check_output(['git', 'log', '-1', '--format=%cd', '--date=short'],
+                                       text=True).strip() or date.today().isoformat()
+    except Exception:
+        return date.today().isoformat()
+
+
+DATE = _build_date()
 CSS = open(os.path.join(ROOT, "scripts/_style.css"), encoding="utf-8").read()
 CSS += "\n.wrap table.t{width:100%;table-layout:fixed}\n.wrap table.t td,.wrap table.t th{word-break:break-word}\n"
 book = os.path.join(ROOT, "book")

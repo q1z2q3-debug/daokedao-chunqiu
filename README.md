@@ -45,7 +45,7 @@ python3 scripts/build_book.py && python3 scripts/build_site.py
 
 ## 四、引用
 
-润泽. 润泽说 道可道之春秋：v0.1.3. 2026. https://q1z2q3-debug.github.io/daokedao-chunqiu/
+润泽. 润泽说 道可道之春秋：v0.9.2. 2026. https://q1z2q3-debug.github.io/daokedao-chunqiu/
 
 ## 五、许可
 

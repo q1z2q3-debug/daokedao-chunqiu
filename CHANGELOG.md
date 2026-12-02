@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## v0.9.2　2026-12-02　机器入口修订
+
+- **单篇通道去污（P0）**：`book/ascii/*.md` 原先直接拷贝母本，255 篇各留 2 处 `{{story}}`/`{{fig}}` 占位（共 510 个）。新增 `scripts/build_ascii.py`，把图占位替换为 raw 直链（故事图 `docs/fig/*.html`、义理图 `assets/fig/*.svg`），现 255 篇残留占位 0。
+- **合卷层级（P1）**：`book/FULL.md` 由「篇、节同为 `##`」改为篇 `##`、节 `###`，255 篇 × 14 节成为 255 个干净子树；篇首加坐标前置说明（十二公年表、节序、引用格式、许可、索引指针）。
+- **索引字段（P1）**：`book/index.json` 增 `slug`、`bce`、`section_count`、`fig_width/fig_height`、`story_min_height`、`full_start/full_end`（UTF-8 字节偏移，可对合卷零拷贝定点切），并给 `page/story/fig` 各配一套 `*_raw_*`（GitHub raw）——不再把唯一真链只放 Pages。
+- **llms.txt 路由（P2）**：补「怎么取」三条与「已知限制」三条；逐篇直链附公元前年份。
+- **日期单一来源（P3）**：`build_book.py` 的硬编码 `2026-11-28` 与 `build_site.py` 的 `date.today()` 统一改为读 `git log -1 --date=short`；README 引用示例随版本更新。
+- **全局守门**：新增 `scripts/gate.py`，扫 book/ascii、合卷、索引、llms、docs 全量 html/svg（剥 `<pre><code>` 后）与 APK 资产，出现 `{{`／`}}`／`__KEY__` 即非零退出；并核合卷 255 篇 / 3570 节与 index 偏移是否逐篇落在 `## CJxxx`。已接入 `build_site.py` 与 `build_apk.sh` 末尾。
+
 ## v0.9.1　2026-12-02　全书校对版
 
 - **APK 闪退修复**：`MainActivity.java` 的 `package __PACKAGE__` 与 `__PAPER__` 占位符未替换，编出的活动类为 `__PACKAGE__.MainActivity`，与清单 `com.runze.daokedaochunqiu.MainActivity` 不符，启动即 ActivityNotFound；`build_apk.sh` 增占位替换（包名取 config、纸色取 `paper`），重出包 dex 内类名核对一致。

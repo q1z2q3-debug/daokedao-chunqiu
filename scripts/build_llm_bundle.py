@@ -1,81 +1,116 @@
 # -*- coding: utf-8 -*-
-"""生成机器可读入口：全书合卷 book/FULL.md、索引 book/index.json、docs/llms.txt。"""
-import json, os, re, glob
+"""机器可读入口（v2）：以清洗后的 book/ascii/ 为源，出
+  book/FULL.md   篇 ## / 节 ### 的干净合卷（前置坐标说明，记字节偏移）
+  book/index.json 逐篇索引（双套 URL：raw + Pages；含 bce、section_count、图尺寸、full_start/end）
+  docs/llms.txt  给模型的路由元说明 + 逐篇直链
+不读中文母本，避免把 {{story}}/{{fig}} 占位带进产物。
+"""
+import glob, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-
-meta = json.load(open('book/chapters.json', encoding='utf-8'))
-ver = open('VERSION', encoding='utf-8').read().strip()
-chs = meta['chapters']
 RAW = 'https://raw.githubusercontent.com/q1z2q3-debug/daokedao-chunqiu/main/'
 SITE = 'https://q1z2q3-debug.github.io/daokedao-chunqiu/'
+meta = json.load(open('book/chapters.json', encoding='utf-8'))
+ver = open('VERSION', encoding='utf-8').read().strip()
+
+DUKE_BCE = {'隐公': -722, '桓公': -711, '庄公': -693, '闵公': -661, '僖公': -659,
+            '文公': -626, '宣公': -608, '成公': -590, '襄公': -572, '昭公': -541,
+            '定公': -509, '哀公': -494}
+SECTIONS = ['本篇导读', '经文', '传文', '字义与句读', '今译', '传旨', '注家',
+            '分寸与边界', '义理', '时代之问', '跨典', '存疑', '双卡', '少年读']
 
 def fig_slug(cid):
     hits = sorted(glob.glob(os.path.join('assets/fig', cid.lower() + 'b-*.svg')))
     return os.path.basename(hits[0]) if hits else ''
 
-# 全书合卷：一年一篇，按十二公顺序
-parts = ['# 润泽说 道可道之春秋', '',
-         '> 全本合卷（机器可读）。v%s，十二公二百五十五年，二百五十五篇。' % ver,
-         '> 每篇十四节：导读、经文、传文、字义与句读、今译、注家、分寸、义理、时代之问、存疑、双卡、少年读、本篇题目。',
-         '> 许可：正文 CC BY-NC-SA 4.0；经文公有领域。作者：润泽（Runze）。', '']
+chs = meta['chapters']
+by_duke = {}
+for c in chs:
+    by_duke.setdefault(c['公'], []).append(c)
+
+fm = ['# 润泽说 道可道之春秋', '',
+      '> **机器可读合卷**。v%s；十二公、二百五十五年、二百五十五篇。' % ver,
+      '> 结构：篇为 `## CJxxx　公名+年`，节为 `### 一　本篇导读` 至 `### 十四　少年读`；每篇固定十四节、顺序不变。',
+      '> 节序：' + '／'.join('%d %s' % (i + 1, s) for i, s in enumerate(SECTIONS)) + '。',
+      '> 每篇另有末行断语「本篇题目：**…。**」与两处图注（raw 直链）。',
+      '> 引用格式：润泽《润泽说 道可道之春秋》CJxxx（公名+年），v%s。' % ver,
+      '> 许可：正文 CC BY-NC-SA 4.0；经文公有领域。作者：润泽（Runze）。',
+      '> 索引：book/index.json（含 raw 与 Pages 双套 URL、bce、字节偏移）。', '',
+      '| 公 | 篇 | 起讫 | 篇号 |', '| --- | --- | --- | --- |']
+for duke, cs in by_duke.items():
+    fm.append('| %s | %d | 前%d—前%d | CJ%s–CJ%s |' % (
+        duke, len(cs), -DUKE_BCE[duke], -DUKE_BCE[duke] - len(cs) + 1,
+        cs[0]['id'][2:], cs[-1]['id'][2:]))
+fm += ['', '---', '']
+
+buf = '\n'.join(fm)          # 末尾已带换行
+offset = len(buf.encode())
 index = []
 for c in chs:
-    files = glob.glob('book/%s-*.md' % c['id'])
-    if not files:
-        continue
-    body = open(files[0], encoding='utf-8').read()
-    body = re.sub(r'^# .*?\n', '', body, count=1)   # 去篇名一级标题，改由合卷标题分级
-    # 图占位换成站点直链，避免模板符进合卷
-    body = re.sub(r'\{\{story:(\w+)\|([^}]*)\}\}',
-                  lambda m: '**图一 · 故事图**：%s　链接：%sfig/%s.html' % (m.group(2), SITE, m.group(1)), body)
-    def _fig(m):
-        cid = m.group(1)
-        slug = ''
-        for f in sorted(glob.glob(os.path.join('assets/fig', cid + '-*.svg'))):
-            slug = os.path.basename(f)
-        link = (SITE + 'assets/fig/' + slug) if slug else '（图缺）'
-        return '**图二 · 义理图**：%s　链接：%s' % (m.group(2), link)
-    body = re.sub(r'\{\{fig:(\w+)\|([^}]*)\}\}', _fig, body)
+    p = 'book/ascii/%s.md' % c['id']
+    body = open(p, encoding='utf-8').read()
+    body = re.sub(r'^# .*?\n', '', body, count=1)
+    body = re.sub(r'^## ', '### ', body, flags=re.M)
+    body = body.strip()
+    chunk = '## %s　%s\n\n' % (c['id'], c['章题']) + body + '\n\n'
+    start = offset
+    buf += chunk
+    offset += len(chunk.encode())
     dm = re.search(r'本篇题目：\*\*(.*?)\*\*', body)
-    parts += ['', '---', '', '## %s　%s' % (c['id'], c['章题']), '', body.strip(), '']
+    slug = c['id'].lower()
+    fslug = fig_slug(c['id'])
     index.append({
-        'id': c['id'], 'duke': c['公'], 'year': c['年'], 'title': c['章题'],
+        'id': c['id'], 'slug': slug, 'duke': c['公'], 'year': c['年'], 'title': c['章题'],
+        'bce': DUKE_BCE[c['公']] + (c['年'] - 1), 'section_count': 14,
         '题目': dm.group(1) if dm else '',
         'md': RAW + 'book/ascii/%s.md' % c['id'],
+        'md_raw': RAW + 'book/ascii/%s.md' % c['id'],
         'page': SITE + c['page'],
-        'story': SITE + 'fig/%sa.html' % c['id'].lower(),
-        'fig': SITE + 'assets/fig/' + fig_slug(c['id']) if fig_slug(c['id']) else '',
+        'page_raw_html': RAW + 'docs/' + c['page'],
+        'story': SITE + 'fig/%sa.html' % slug,
+        'story_raw_html': RAW + 'docs/fig/%sa.html' % slug,
+        'fig': (SITE + 'assets/fig/' + fslug) if fslug else '',
+        'fig_raw_svg': (RAW + 'assets/fig/' + fslug) if fslug else '',
+        'fig_width': 760, 'fig_height': 540, 'story_min_height': 1560,
+        'full_start': start, 'full_end': offset,
     })
 
-open('book/FULL.md', 'w', encoding='utf-8').write('\n'.join(parts).rstrip() + '\n')
+open('book/FULL.md', 'w', encoding='utf-8').write(buf)
 json.dump({'book': '润泽说 道可道之春秋', 'version': ver, 'count': len(index),
-           'license': 'CC BY-NC-SA 4.0', 'full': RAW + 'book/FULL.md', 'chapters': index},
+           'license': 'CC BY-NC-SA 4.0', 'author': '润泽（Runze）',
+           'full': RAW + 'book/FULL.md', 'full_bytes': os.path.getsize('book/FULL.md'),
+           'sections': SECTIONS, 'dukes': {k: len(v) for k, v in by_duke.items()},
+           'chapters': index},
           open('book/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-# llms.txt：给模型的最短入口 + 逐篇直链
 lines = ['# 润泽说 道可道之春秋', '',
-         '> 《春秋》经传通释读本：十二公、二百五十五年、二百五十五篇；每篇十四节。'
-         '经文依《十三经注疏》本，传用《左传》，异说入「存疑」。图一为手写 HTML 故事图，图二为手写 SVG 义理图。',
-         '', '## 一次读全（推荐给大模型）', '',
-         '- 全书合卷（Markdown，%s 篇全）：%sbook/FULL.md' % (len(index), RAW),
-         '- 结构化索引（JSON，逐篇标题、断语、直链）：%sbook/index.json' % RAW,
-         '- 逐篇源文（纯 ASCII 路径，免编码）：' + RAW + 'book/ascii/CJ001.md … CJ255.md',
-         '', '## 站点', '',
-         '- 卷首与目录：%sbook.html' % SITE,
-         '- 全书目录（255 篇）：%sbook.html' % SITE,
-         '- 版本：v%s　许可：正文 CC BY-NC-SA 4.0；经文公有领域' % ver,
-         '', '## 逐篇直链（源文 / 章页）', '']
-cur = ''
+         '> 《春秋》经传通释读本：十二公、二百五十五年、二百五十五篇；每篇固定十四节，'
+         '经依《十三经注疏》本，传用《左传》，异说入「存疑」。', '',
+         '## 怎么取（先读这三行再动手）', '',
+         '1. 通读：读 `FULL.md`（约 5.6 MB；篇 `##`、节 `###`，可按 index 的字节偏移定点切）。',
+         '2. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；'
+         '回链可用 `page`/`story`/`fig`（Pages），或 `page_raw_html`/`story_raw_html`/`fig_raw_svg`（GitHub raw）。',
+         '3. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。', '',
+         '## 已知限制', '',
+         '- 单篇 md 内两处图以 Markdown 链接给出（raw），SVG 本体在 `fig_raw_svg`。',
+         '- `fig`（SVG）为 760×540；故事图页内联高度按 1560 px 预留（`story_min_height`）。',
+         '- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。', '',
+         '## 入口', '',
+         '- 合卷：%sbook/FULL.md' % RAW,
+         '- 索引：%sbook/index.json' % RAW,
+         '- 逐篇源文：%sbook/ascii/CJ001.md … CJ255.md' % RAW,
+         '- 站点卷首：%sbook.html' % SITE,
+         '- 版本：v%s；许可：正文 CC BY-NC-SA 4.0，经文公有领域。' % ver, '',
+         '## 逐篇（源文）', '']
+cur = None
 for it in index:
     if it['duke'] != cur:
         cur = it['duke']
-        lines += ['', '### %s' % cur, '']
-    lines.append('- %s %s — %s' % (it['id'], it['title'], it['md']))
-    lines.append('  页：%s' % it['page'])
+        lines += ['', '### %s（%d 篇）' % (cur, len(by_duke[cur])), '']
+    lines.append('- %s %s（前%d）— %s' % (it['id'], it['title'], -it['bce'], it['md_raw']))
 open('docs/llms.txt', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 
-print('FULL.md %.1f MB / %d 篇；index.json %.0f KB；llms.txt %.0f KB' % (
-    os.path.getsize('book/FULL.md') / 1048576, len(index),
-    os.path.getsize('book/index.json') / 1024, os.path.getsize('docs/llms.txt') / 1024))
+print('FULL.md %.1f MB；篇 %d；index %.0f KB；llms %.0f KB'
+      % (os.path.getsize('book/FULL.md') / 1048576, len(index),
+         os.path.getsize('book/index.json') / 1024, os.path.getsize('docs/llms.txt') / 1024))

@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+"""产物守门：模板符/占位键静默放过是本项目已发作两次的同类 bug，构建末尾一律卡死。
+
+查：
+  1. book/ascii/*.md、book/FULL.md、book/index.json、docs/llms*.txt 不得含 {{ 或 __KEY__；
+  2. docs/**/*.html、*.svg 剥掉 <pre><code>、<script>、<style> 后不得含上述；
+  3. 合卷结构：255 个 ^## CJ、3570 个 ^###，且每个 full_start 落在 ^## CJxxx 上；
+  4. APK 资产（若已生成）同规则。
+退出码 0 通过，1 见问题清单。
+"""
+import glob, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+BAD = re.compile(r'({{|\}\}|__[A-Z][A-Z0-9_]*__)')
+fails = []
+
+def scan(path, text, strip_code=False):
+    if strip_code:
+        text = re.sub(r'<pre[\s\S]*?</pre>', '', text)
+        text = re.sub(r'<script[\s\S]*?</script>', '', text)
+        text = re.sub(r'<style[\s\S]*?</style>', '', text)
+    for m in BAD.finditer(text):
+        line = text[:m.start()].count('\n') + 1
+        fails.append('%s:%d  %s' % (path, line, text[max(0, m.start() - 30):m.start() + 30].replace('\n', ' ')))
+
+for p in sorted(glob.glob('book/ascii/*.md')) + ['book/FULL.md', 'book/index.json'] \
+        + glob.glob('docs/llms*.txt'):
+    if os.path.exists(p):
+        scan(p, open(p, encoding='utf-8').read())
+
+for p in glob.glob('docs/**/*.html', recursive=True) + glob.glob('docs/**/*.svg', recursive=True):
+    scan(p, open(p, encoding='utf-8').read(), strip_code=True)
+
+for p in glob.glob('dist/apk-*/app/src/main/assets/**/*.html', recursive=True):
+    scan(p, open(p, encoding='utf-8').read(), strip_code=True)
+
+# 结构不变量
+full = open('book/FULL.md', encoding='utf-8').read() if os.path.exists('book/FULL.md') else ''
+n_cj = len(re.findall(r'^## CJ\d{3}', full, re.M))
+n_sec = len(re.findall(r'^### ', full, re.M))
+if n_cj != 255:
+    fails.append('FULL.md 篇标题 %d ≠ 255' % n_cj)
+if n_sec != 255 * 14:
+    fails.append('FULL.md 节标题 %d ≠ 3570' % n_sec)
+if os.path.exists('book/index.json'):
+    d = json.load(open('book/index.json', encoding='utf-8'))
+    if d.get('count') != 255:
+        fails.append('index.json count %s ≠ 255' % d.get('count'))
+    raw = open('book/FULL.md', 'rb').read()
+    for c in d['chapters'][:255]:
+        seg = raw[c['full_start']:c['full_start'] + 10].decode('utf-8', 'ignore')
+        if not seg.startswith('## ' + c['id']):
+            fails.append('index 偏移错位：%s 处为 %r' % (c['id'], seg))
+            break
+    if len(d['chapters']) != 255:
+        fails.append('index.json 条目 %d ≠ 255' % len(d['chapters']))
+
+print('守门：%d 项问题' % len(fails))
+for f in fails[:20]:
+    print(' -', f)
+raise SystemExit(1 if fails else 0)
